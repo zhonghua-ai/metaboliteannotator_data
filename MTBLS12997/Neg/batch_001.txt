@@ -1,0 +1,145 @@
+.alpha.-hederin	73296
+.alpha.-keto-.gamma.-(methylthio)butyric acid	473
+.alpha.-muricholic acid	91746174
+.beta.-muricholic acid	
+.beta.-nicotinamide adenine dinucleotide(NAD)	
+(4Z,7Z,10Z,13Z,16Z,19Z)-4,7,10,13,1 6,19-Docosahexaenoic acid	
+(desmethyl)hydroxycerivastatin	
+(n-(-2-acetamido))-2-aminoethanesulfonic acid	81832
+(phenoxymethyl)penicilloic acid	
+(S)-2-Hydroxyglutarate	439939
+1-(10z-heptadecenoyl)-sn-glycero-3-phospho-(1'-rac-glycerol)	
+1-o-(9z-octadecenyl)-sn-glycero-2,3-cyclic-phosphate	91746115
+1-o-octyl-2-o-(n-methylcarbamoyl)-sn-glyceryl-3-phosphorylcholine	71684644
+1-oleoyl-2-hydroxy-sn-glycero-3-phospho-(1'-rac-glycerol)	
+1-Oleoyl-L-.alpha.-lysophosphatidic acid	5311263
+1-palmitoyl-2-hydroxy-sn-glycero-3-phospho-(1'-rac-glycerol)	
+1-palmitoyl-2-lauroyl-sn-glycero-3-phosphorylcholine	5313157
+1-palmitoyl-2-linoleoyl-sn-glycero-3-phospho-(1'-rac-glycerol)	46891841
+1-Palmitoyl-2-oleoyl-phosphatidylglycerol	5283509
+1-stearoyl-2-arachidonoyl-sn-glycero-3-phosphoserine	24779545
+1-stearoyl-2-docosahexaenoyl-sn-glycero-3-phospho-(1'-sn-glycerol)	46891853
+1-stearoyl-2-hydroxy-sn-glycero-3-phosphoethanolamine	46891690
+1-stearoyl-2-linoleoyl-sn-glycero-3-phosphoethanolamine	9546749
+1-stearoyl-2-linoleoyl-sn-glycero-3-phosphoethanolamine	5114443
+1-stearoyl-2-linoleoyl-sn-glycero-3-phosphoethanolamine	6274167
+1,2-dioleoyl-sn-glycero-3-phospho-l-serine	6438639
+1.alpha.-methyl-5.alpha.-androstan-3.alpha.,17.beta.-diol glucuronide	
+11-dehydrothromboxane b2	5280891
+11-ketofusidic acid	3082108
+11,14,17-eicosatrienoic acid, (z,z,z)-	5312529
+15-cyclohexylpentanorprostaglandin f2.alpha.	
+15-hydroxy-5z,8z,11z,13e,17z-eicosapentaenoic acid	16061131
+17-phenyltrinor-13,14-dihydroprostaglandin a2	
+18.beta.-glycyrrhetinic acid	3230
+19,20-dihydroxy-4z,7z,10z,13z,16z-docosapentaenoic acid	16061148
+1h-indole-3-propanoic acid	3744
+2-arachidonoyl-1-palmitoyl-sn-glycero-3-phosphoethanolamine	171041409
+2-arachidonoyl-1-palmitoyl-sn-glycero-3-phosphoethanolamine	71306340
+2-heptyl-4-hydroxyquinoline n-oxide	1561
+2-keto-3-deoxyoctonic acid	4636210
+2-keto-d-gluconic acid	3035456
+2-linoleoyl-1-palmitoyl-sn-glycero-3-phosphoethanolamine	6021687
+2-oleoyl-1-palmitoyl-sn-glycero-3-phosphoserine	9853619
+2,3-Dihydroxy-3-methylbutyric acid	677
+2,3-dinorthromboxane b1	52921884
+2,5,7,8-tetramethyl-2-(.beta.-carboxyethyl)-6-hydroxychroman	12073949
+2'-chloro-2-hydroxy-5-methylbenzophenone	223480
+3- quinolinecarboxylic acid, 1,4,5,6,7,8-hexahydro-4-(3-hydroxyphenyl)-7-(2- methoxyphenyl)-2-methyl-5-oxo-, 2-methoxyethyl ester	
+3-(aminomethyl)-7-fluoroquinolin-2-ol	24265157
+3-(cyclohexylamino)-2-hydroxy-1-propanesulfonic acid	2733480
+3-Hydroxycapric acid	26612
+3-hydroxystanozolol glucuronide	102494045
+3-ketofusidic acid	
+3-methoxylimaprost	91746215
+3,5-dichlorosalicylic acid	9445
+3.alpha.-hydroxy-7-oxo-5.beta.-cholanic acid	444262
+3.alpha.,6.alpha.-mannotriose	3492976
+3.alpha.,7.alpha.-dihydroxy-12-oxocholanoic acid	
+3.beta.-hydroxymevastatin	
+3'-hydroxyrepaglinide	
+4-(2-hydroxyethyl)piperazine-1-(2-hydroxypropanesulfonic acid)	100205
+5-heptenoic acid, 7-[(1r,2r,3s,5s)-2-[(1e,3r)-3-(2,3-dihydro-1h-inden-2-yl)-3-hydroxy-1-propen-1-yl]-3-fluoro-5-hydroxycyclopentyl]-, (5z)-	5311238
+5-heptenoic acid, 7-[(1r,2r,3s,5s)-2-[(1e,3s)-3-(2,3-dihydro-1h-inden-2-yl)-3-hydroxy-1-propen-1-yl]-3-fluoro-5-hydroxycyclopentyl]-, (5z)-	12073628
+5-Hydroxyhexanoic acid	170748
+5-iodo-2'-deoxyuridine	5905
+5-Methoxyindoleacetate	18986
+5.alpha.-androstan-3.alpha.,17.beta.-diol-o-3-.beta.-glucuronic acid	
+5(s),14(r)-lipoxin b4	5280915
+7(s),17(s)-dihydroxy-8(e),10(z),13(z),15(e),19(z)-docosapentaenoic acid	91886114
+7(s),17(s)-dihydroxy-8(e),10(z),13(z),15(e),19(z)-docosapentaenoic acid	11588593
+9(S)-HODE	5312830
+9s,11r,15s-trihydroxy-20a,20b-dihomo-5z,13e-prostadienoic acid	5283103
+Adenosine 2'-monophosphate	94136
+Adenylyl(3'-5')cytidine	91746281
+Adynerin	441840
+all cis-(6,9,12)-Linolenic acid	
+Androstendione	6128
+Apigenin 7-glucuronide	5319484
+Ascorbyl stearate	54725318
+Benzoic acid, 3-[[(3-carboxycyclohexyl)amino]carbonyl]-4-[3-[4-(4-phenoxybutoxy)phenyl]propoxy]-	53394034
+Beta-hydroxybutyrate	441
+Beta-hydroxybutyrate	3541112
+Blood group b trisaccharide	54177368
+Borrelidin	6436801
+Chenodeoxycholate	9548590
+Cholesteryl sulfate	65076
+Cis-4,7,10,13,16,19-docosahexaenoic acid	445580
+Cyclic adenosine diphosphate ribose	123847
+Cytidine-5'-monophospho-n-acetylneuraminic acid	448209
+D-galacturonic acid	439215
+D-Mannitol 1-phosphate	130418
+D-ribulose 5-phosphate	439184
+D-turanose	54301978
+D-turanose	242530
+D-turanose	91746259
+Desmethylverapamil	
+Dl-lactate	91435
+DL-tyrosine	1153
+Eplerenone hydroxy acid	9869347
+Ferulic acid methyl ester	5357283
+Ginsenosidero	11815492
+Hydroferulic acid	14340
+Ile-thr	18218220
+Itaconic acid	811
+Kendomycin	5472093
+L-alaninamide, n-[2-[2-(hydroxyamino)-2-oxoethyl]-4-methyl-1-oxopentyl]-3-methyl-l-valyl-n-(2-aminoethyl)-	
+L-Arabinono-1,4-lactone	191190
+L-gulono-1,4-lactone	439373
+L-leucine, n-acetyl	
+Leu-Leu	76807
+Leukotriene e4	5280879
+Lithosprmoside	91884811
+Lovastatin hydroxy acid	23689330
+Loxistatin acid	123664
+Loxistatin acid	3188
+Loxistatin acid	54298536
+Mangostine	5281650
+Met-Gly	6992930
+Methanone, (6-hydroxy-1-pentyl-1h-indol-3-yl)-1-naphthalenyl-	
+Methopterine	135434845
+Methylprednisolone succinate	16923
+Muramic acid	441038
+N-(2-phosphate-1r-methylethyl)-5z,8z,11z,14z-eicosatetraenamide	35026345
+N-acetyl-d-galactosaminitol	165880
+N-Acetyl-D-Glucosamine 6-Phosphate	440996
+N-acetylcysteinamide	82333
+N-nitroso-n-methyl-3-aminopropionic acid	151519
+N-octyl sulfate	5121662
+N.alpha.-benzoyl-asn-gly-thr-amide	
+Norfloxacin	4539
+Palmitic acid	985
+Phe-met-arg-phe-amide	10100083
+Probucol	4912
+Propanoic acid, 2-[[4-[2-[[(cyclohexylamino)carbonyl](4-cyclohexylbutyl)amino]ethyl]phenyl]thio]-2-methyl-	3392731
+Prostaglandin f1.alpha.	5280939
+Ribitol	6912
+Rifabutin	
+Sebacic acid	5192
+sn-Glycerol 3-phosphoethanolamine	
+Sta-4c (tentative)	133052794
+Suberic acid	10457
+Tyr-Pro	9795637
+Val-Ile	7010532
+Valerenic acid	6440940
+

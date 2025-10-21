@@ -1,0 +1,385 @@
+"compound_name","exact_match"
+"(R)-4'-phosphopantothenic acid",TRUE
+"1-deoxy-D-altro-heptulose 7-phosphate",TRUE
+"1-methyladenosine",TRUE
+"1-methyluric acid",TRUE
+"1,7-dimethyluric acid",TRUE
+"10-formyldihydrofolic acid",TRUE
+"16-hydroxyhexadecanoic acid",TRUE
+"2-(alpha-D-mannosyl)-D-glyceric acid",TRUE
+"2-dehydro-3-deoxy-D-gluconic acid",TRUE
+"2'-deoxyadenosine",TRUE
+"3-(4-hydroxyphenyl)lactic acid",TRUE
+"3-(beta-D-ribofuranosyl)uric acid",TRUE
+"3-dehydroquinic acid",TRUE
+"3-hydroxy-3-methylglutaric acid",TRUE
+"3,4-dihydroxybenzoic acid",TRUE
+"4-amino-4-deoxychorismic acid",TRUE
+"4-hydroxybenzoic acid",TRUE
+"4-hydroxyphenylpyruvic acid",TRUE
+"5-hydroxy-L-tryptophan",TRUE
+"5-hydroxy-N-formylkynurenine",TRUE
+"5-hydroxyisouric acid",TRUE
+"5-oxo-L-proline",TRUE
+"6-phospho-D-gluconic acid",TRUE
+"7-O-acetylsalutaridinol",TRUE
+"9-riburonosylhypoxanthine",TRUE
+"Acetyl-maltose",TRUE
+"adenine",TRUE
+"adenosine",TRUE
+"adenosine 5'-monophosphate",TRUE
+"allantoin",TRUE
+"alpha-D-galactose 1-phosphate",TRUE
+"arachidonic acid",TRUE
+"beta-alanyl-L-arginine",TRUE
+"carglumic acid",TRUE
+"carnosine",TRUE
+"catechol",TRUE
+"CDP-ethanolamine",TRUE
+"CDP-glycerol",TRUE
+"CDP-N-methylethanolamine",TRUE
+"cephalosporin C",TRUE
+"chavicol",TRUE
+"cholesterol sulfate",TRUE
+"chorismic acid",TRUE
+"cis-aconitic acid",TRUE
+"cis-caffeic acid",TRUE
+"creatine",TRUE
+"cycasin",TRUE
+"cysteic acid",TRUE
+"cytidine",TRUE
+"cytidine 5'-monophosphate",TRUE
+"D-glucaric acid",TRUE
+"D-gluconic acid",TRUE
+"D-glyceric acid",TRUE
+"D-lysine",TRUE
+"D-lysopine",TRUE
+"D-mannitol",TRUE
+"D-nopaline",TRUE
+"D-octopine",TRUE
+"dATP",TRUE
+"dCDP",TRUE
+"deacetoxycephalosporin C",TRUE
+"dihydrofolic acid",TRUE
+"dihydroxyacetone phosphate",TRUE
+"dihydrozeatin",TRUE
+"Dihydrozeatin riboside",TRUE
+"fructoselysine 6-phosphate",TRUE
+"gamma-Glu-Glu",TRUE
+"gamma-glutamyl-beta-cyanoalanine",TRUE
+"glutaryl-CoA",TRUE
+"glutathione",TRUE
+"glutathione disulfide",TRUE
+"glycerol 1-phosphate",TRUE
+"glycocholic acid",TRUE
+"glycodeoxycholic acid",TRUE
+"guanine",TRUE
+"guanosine",TRUE
+"hexadecanoic acid",TRUE
+"hypoxanthine",TRUE
+"inosine",TRUE
+"isethionic acid",TRUE
+"isopenicillin N",TRUE
+"L-arginine",TRUE
+"L-asparagine",TRUE
+"L-aspartic acid",TRUE
+"L-citrulline",TRUE
+"L-cysteine",TRUE
+"L-cystine",TRUE
+"L-glutamic acid",TRUE
+"L-glutamine",TRUE
+"L-histidine",TRUE
+"L-isoleucine",TRUE
+"L-kynurenine",TRUE
+"L-lyxonic acid",TRUE
+"L-ornithine",TRUE
+"L-phenylalanine",TRUE
+"L-saccharopine",TRUE
+"L-serine",TRUE
+"L-threonine",TRUE
+"L-threonylcarbamoyladenylate",TRUE
+"L-tryptophan",TRUE
+"L-tyrosine",TRUE
+"L-valine",TRUE
+"L-xylonic acid",TRUE
+"linoleic acid",TRUE
+"marmesin",TRUE
+"melibiitol",TRUE
+"mesaconic acid",TRUE
+"meso-tartaric acid",TRUE
+"methyl beta-D-galactoside",TRUE
+"myristoyl-CoA",TRUE
+"N-acetyl-beta-alanine",TRUE
+"N-acetyl-beta-D-galactosamine",TRUE
+"N-acetyl-D-glucosamine",TRUE
+"N-acetyl-L-aspartic acid",TRUE
+"N-acetyl-L-glutamic acid",TRUE
+"N-acetylmuramic acid 6-phosphate",TRUE
+"N-acetylneuraminic acid",TRUE
+"N-carbamoyl-L-aspartic acid",TRUE
+"N-formimidoylglycine",TRUE
+"N-Succinyl-L,L-2,6-diaminopimelate",TRUE
+"N,N-dimethylethanolamine phosphate",TRUE
+"N,N'-diacetylchitobiose",TRUE
+"nebularine",TRUE
+"nitrilotriacetic acid",TRUE
+"O-phospho-L-serine",TRUE
+"O-phosphoethanolamine",TRUE
+"ophthalmic acid",TRUE
+"oripavine",TRUE
+"orotic acid",TRUE
+"phenylacetylglycine",TRUE
+"propanoyl phosphate",TRUE
+"propynoic acid",TRUE
+"pseudouridine",TRUE
+"psoralen",TRUE
+"pyridoxine",TRUE
+"pyruvic acid",TRUE
+"rutin",TRUE
+"S-(Formylmethyl)glutathione",TRUE
+"S-(hydroxymethyl)glutathione",TRUE
+"S-adenosyl-L-homocysteine",TRUE
+"S-formylglutathione",TRUE
+"SAICAR",TRUE
+"salutaridine",TRUE
+"serine",TRUE
+"sn-glycerol 3-phosphate",TRUE
+"sphingosine 1-phosphate",TRUE
+"stachyose",TRUE
+"sucrose",TRUE
+"sulfoacetaldehyde",TRUE
+"sulfoacetic acid",TRUE
+"taurochenodeoxycholic acid",TRUE
+"taurolithocholic acid",TRUE
+"tauropine",TRUE
+"Tetrahydrocorticosterone",TRUE
+"thebaine",TRUE
+"trans-4-coumaric acid",TRUE
+"trans-aconitic acid",TRUE
+"trans-ferulic acid",TRUE
+"trans-urocanic acid",TRUE
+"trans-vaccenic acid",TRUE
+"Tyr-Arg",TRUE
+"uridine",TRUE
+"uridine 5'-monophosphate",TRUE
+"xanthosine",TRUE
+"3-phosphonooxypyruvic acid",TRUE
+"3-(4-oxo-4,5-dihydro-1H-imidazol-5-yl)propanoic acid",TRUE
+"2-hydroxy-4-oxobutane-1,2,4-tricarboxylic acid",TRUE
+"beta-alanine",TRUE
+"citric acid",TRUE
+"4-hydroxyphenylglyoxylic acid",TRUE
+"butynedioic acid",TRUE
+"N-benzoylglycine",TRUE
+"malic acid",TRUE
+"5-guanidino-2-oxopentanoic acid",TRUE
+"L-dopaquinone",TRUE
+"myo-inositol",TRUE
+"oxalic acid",TRUE
+"(1s,4s)-prephenic acid",TRUE
+"succinic acid",TRUE
+"2-hydroxy-3-oxopropanoic acid",TRUE
+"taurine",TRUE
+"7,9-dihydro-1H-purine-2,6,8(3H)-trione",TRUE
+"9H-xanthine",TRUE
+"NADP zwitterion",TRUE
+"NAD zwitterion",TRUE
+"UDP",TRUE
+"toluene-4-sulfonic acid",TRUE
+"(-)-quinic acid",TRUE
+"(R)-pantothenic acid",TRUE
+"xylitol",TRUE
+"4-methoxybenzoic acid",TRUE
+"beta-D-fructofuranose 1,6-bisphosphate",TRUE
+"4-Hydroxyisophthalic acid",TRUE
+"CDP-choline(1+)",TRUE
+"ADP alpha-D-glucoside",TRUE
+"UDP-alpha-D-galactose",TRUE
+"acetylpyruvic acid",TRUE
+"ADP-D-ribose",TRUE
+"beta-L-fucose 1-phosphate",TRUE
+"glutaurine",TRUE
+"1-methyl-7H-xanthine",TRUE
+"N(omega)-phospho-L-arginine",TRUE
+"N(2)-phenylacetyl-L-glutamine",TRUE
+"D-glucurono-6,3-lactone",TRUE
+"3-(indol-3-yl)lactic acid",TRUE
+"(S)-lactic acid",TRUE
+"hypotaurine",TRUE
+"anserine",TRUE
+"coproporphyrin III",TRUE
+"N-glycoloyl-beta-neuraminic acid",TRUE
+"N(4)-(beta-N-acetyl-D-glucosaminyl)-L-asparagine",TRUE
+"N(omega),N(omega)-dimethyl-L-arginine",TRUE
+"glycerophosphatidylethanolamine",TRUE
+"L-gamma-glutamyl-L-cysteine",TRUE
+"N(5)-(L-1-carboxyethyl)-L-ornithine",TRUE
+"L-alanyl-L-glutamic acid",TRUE
+"oxaloacetic acid 4-methyl ester",TRUE
+"D-galactonic acid",TRUE
+"(S)-4-amino-5-oxopentanoic acid",TRUE
+"D-mannitol 1-phosphate",TRUE
+"5'-phosphoribosyl-N-formylglycinamide",TRUE
+"D-xylopyranose",TRUE
+"D-gulonic acid",TRUE
+"L-methionine S-oxide",TRUE
+"Glutathione episulfonium ion",TRUE
+"orotidine 5'-phosphate",TRUE
+"3alpha(S)-strictosidine",TRUE
+"5-amino-1-(5-phospho-beta-D-ribosyl)imidazole",TRUE
+"L-serine O-sulfate",TRUE
+"maltose 1-phosphate",TRUE
+"N(2),N(5)-dibenzoyl-L-ornithine",TRUE
+"Ac-Asp-Glu",TRUE
+"isochorismic acid",TRUE
+"beta-citrylglutamic acid",TRUE
+"L-glutamic 5-semialdehyde",TRUE
+"L-gamma-glutamyl phosphate",TRUE
+"2-deoxy-scyllo-inosamine",TRUE
+"X-14847",TRUE
+"3-phospho-D-glyceric acid",TRUE
+"D-ribulose 5-phosphate",TRUE
+"N(2)-acetyl-L-ornithine",TRUE
+"N-formimidoyl-L-glutamic acid",TRUE
+"2-phospho-D-glyceric acid",TRUE
+"LL-2,6-diaminopimelic acid",TRUE
+"L-arogenic acid",TRUE
+"N-formyl-L-glutamic acid",TRUE
+"O-acetylhomoserine",TRUE
+"pseudouridine 5'-phosphate",TRUE
+"N-acetyl-beta-D-glucosaminylamine",TRUE
+"(2R)-homocitric acid",TRUE
+"alpha-D-Glcp-(1->4)-alpha-D-Glcp-(1->4)-D-Glcp",TRUE
+"beta-D-fructofuranose",TRUE
+"L-glyceraldehyde",TRUE
+"D-citramalic acid",TRUE
+"6-O-acetyl-beta-D-glucose",TRUE
+"(R)-2-O-sulfolactic acid",TRUE
+"(S)-2-hydroxyglutaric acid",TRUE
+"N(2)-succinyl-L-arginine",TRUE
+"(N(omega)-L-arginino)succinic acid",TRUE
+"N-methyl-2-oxoglutaramic acid",TRUE
+"gamma-Glu-Ala",TRUE
+"5-hydroxymethyldeoxycytidylic acid",TRUE
+"1-phospho-alpha-D-galacturonic acid",TRUE
+"N-[(R)-pantothenoyl]-L-cysteine",TRUE
+"N(alpha)-gamma-L-glutamylhistamine",TRUE
+"N-[(R)-4-phosphopantothenoyl]-L-cysteine",TRUE
+"L-2-succinylamino-6-oxoheptanedioic acid",TRUE
+"5-(4-acetoxybut-1-ynyl)-2,2'-bithiophene",TRUE
+"2-(3,4-dihydroxybenzoyloxy)-4,6-dihydroxybenzoic acid",TRUE
+"L-gamma-glutamyl-L-cysteinyl-beta-alanine",TRUE
+"5-(3,4-diacetoxybut-1-ynyl)-2,2'-bithiophene",TRUE
+"methyl 2-O-alpha-L-fucopyranosyl-beta-D-galactoside",TRUE
+"2-(1-hydroxyethyl)thiamine diphosphate",TRUE
+"beta-alanyl-L-lysine",TRUE
+"3'-Dehydro-beta-delta-galactosyl-beta-delta-glucopyranoside",TRUE
+"L-dehydroascorbic acid",TRUE
+"N-4-hydroxyphenylacetylglutamic acid",TRUE
+"CMP-2-aminoethylphosphonate",TRUE
+"N(2)-succinyl-L-glutamic acid",TRUE
+"2,4-dihydroxyhept-2-enedioic acid",TRUE
+"4-methyl-L-glutamic acid",TRUE
+"(2S)-2-[(R)-1-carboxyethylamino]pentanoic acid",TRUE
+"N-acetyl-D-glucosamine 6-phosphate",TRUE
+"amidinoproclavaminic acid",TRUE
+"L-citramalic acid",TRUE
+"2-(alpha-D-mannosyl)-3-phosphoglyceric acid",TRUE
+"17-O-acetylnorajmaline",TRUE
+"5-hydroxy-2-oxo-4-ureido-2,5-dihydro-1H-imidazole-5-carboxylic acid",TRUE
+"3'-dephospho-CoA",TRUE
+"(S)-3-phenyllactic acid",TRUE
+"fumaric acid",TRUE
+"all-cis-5,8,11,14,17-icosapentaenoic acid",TRUE
+"N(6)-(1,2-dicarboxyethyl)-AMP",TRUE
+"N-[(5S)-5-amino-5-carboxypentanoyl]-L-cysteinyl-D-valine",TRUE
+"D-alanyl-D-serine",TRUE
+"D-fructopyranose",TRUE
+"alpha,alpha-trehalose-2-sulfate",TRUE
+"D-mannonic acid",TRUE
+"Indole-3-acetyl-epsilon-L-lysine",TRUE
+"trans-2-carboxybenzylidenepyruvic acid",TRUE
+"3-maleylpyruvic acid",TRUE
+"(2S)-2-isopropylmalic acid",TRUE
+"all-cis-icosa-8,11,14-trienoic acid",TRUE
+"(3E)-4-(2-hydroxyphenyl)-2-oxobut-3-enoic acid",TRUE
+"2-Hydroxy-3-methylbenzalpyruvate",TRUE
+"cellotriose",TRUE
+"1D-myo-inositol 2-(L-cysteinylamino)-2-deoxy-alpha-D-glucopyranoside",TRUE
+"N(1)-(5-phospho-D-ribosyl)glycinamide",TRUE
+"4-oxoglutaramate",TRUE
+"(7S)-salutaridinol",TRUE
+"N-(carboxymethyl)-D-alanine",TRUE
+"(S)-oxalosuccinic acid",TRUE
+"S-(1,2-Dichlorovinyl)glutathione",TRUE
+"cellobionic acid",TRUE
+"L-arabinonic acid",TRUE
+"gamma-L-Glutamyl-L-2-aminobutyrate",TRUE
+"beta-D-fructofuranosyl alpha-D-mannopyranoside",TRUE
+"2-hydroxy-3-carboxybenzylidenepyruvic acid",TRUE
+"cis-4-(8-Hydroxypyren-7-yl)-2-oxobut-3-enoate",TRUE
+"3-O-feruloyl-D-quinic acid",TRUE
+"Glucosamine-1P",TRUE
+"gamma-glutamyltyramine",TRUE
+"beta-D-fructofuranose 1-phosphate",TRUE
+"1D-myo-inositol 2-acetamido-2-deoxy-alpha-D-glucopyranoside",TRUE
+"2-deoxy-scyllo-inosose",TRUE
+"alpha-D-glucosyl-(1->4)-alpha-D-mannose",TRUE
+"2-keto-3-deoxy-L-galactonic acid",TRUE
+"alpha-D-galactosyl-(1->3)-1D-myo-inositol",TRUE
+"vomilenine",TRUE
+"S-(2,2-Dichloro-1-hydroxy)ethyl glutathione",TRUE
+"(S)-3-hydroxydecanoyl-CoA",TRUE
+"L-allopyranose",TRUE
+"nocardicin G",TRUE
+"alpha-D-Glcp-(1->3)-L-Rhap",TRUE
+"Cysteinyldopa",TRUE
+"trans-coumaryl acetate",TRUE
+"8-phospho-3-deoxy-D-manno-oct-2-ulosonic acid",TRUE
+"N-acetyl-D-galactosamine 6-phosphate",TRUE
+"UDP-N-acetyl-alpha-D-glucosamine",TRUE
+"N(5)-phenyl-L-glutamine",TRUE
+"Formylisoglutamine",TRUE
+"keto-D-fructose 6-phosphate",TRUE
+"2-formamido-N(1)-(5-phospho-D-ribosyl)acetamidine",TRUE
+"UDP-4-dehydro-6-deoxy-alpha-D-glucose",TRUE
+"4-(L-gamma-glutamylamino)butanoic acid",TRUE
+"N(6)-(dimethylallyl)adenosine 5'-triphosphate",TRUE
+"Bis(glutathionyl)spermine",TRUE
+"Glutathionylaminopropylcadaverine",TRUE
+"6-tuliposide B",TRUE
+"N(2)-succinyl-L-citrulline",TRUE
+"1-deoxy-D-threo-hexo-2,5-diulose 6-phosphate",TRUE
+"alpha-D-glucosamine 6-phosphate",TRUE
+"S-(Indolylmethylthiohydroximoyl)-L-cysteine",TRUE
+"L-alanyl-gamma-D-glutamyl-meso-2,6-diaminoheptanedioate",TRUE
+"L-Alanyl-gamma-D-glutamyl-L-lysine",TRUE
+"S-sulfanylglutathione",TRUE
+"beta-Asp-Arg",TRUE
+"1-(sn-glycero-3-phospho)-1D-myo-inositol",TRUE
+"ureidoperacrylic acid",TRUE
+"[(2R,3S,4R,5R)-3,4-dihydroxy-5-pyrimidin-1-ium-1-yl-tetrahydrofuran-2-yl]methyl dihydrogen phosphate",TRUE
+"S-(4-Methylthiobutylthiohydroximoyl)-L-cysteine",TRUE
+"CDP-1L-myo-inositol",TRUE
+"2,4-diacetamido-2,4,6-trideoxy-alpha-D-mannopyranose",TRUE
+"bis(1L-myo-inositol) 3,1'-phosphate 1-phosphate",TRUE
+"uridine-5'-aldehyde",TRUE
+"4-carboxy-2-hydroxy-cis,cis-muconic acid",TRUE
+"4-Carboxy-2-hydroxy-6-methoxy-6-oxohexa-2,4-dienoate",TRUE
+"3-hydroxy-2,4-dioxopentyl phosphate",TRUE
+"(Z)-2-methylureidoperacrylic acid",TRUE
+"(2S,4S)-4-hydroxy-2,3,4,5-tetrahydrodipicolinate(2-)",TRUE
+"Ac-Asp-Glu-Glu",TRUE
+"gamma-L-Glutamyl-S-(hercyn-2-yl)-L-cysteine S-oxide",TRUE
+"L-4-Hydroxyphenylglycyl-L-arginine",TRUE
+"tabtoxinine-delta-lactam",TRUE
+"N1-Acetyl-tabtoxinine-beta-lactam",TRUE
+"alpha-D-sedoheptulopyranose 7-phosphate",TRUE
+"P(1),P(4)-bis(5'-guanosyl) tetraphosphate",TRUE
+"S-inosyl-L-homocysteine",TRUE
+"2-hydroxy-3-(3-oxoprop-1-enyl)but-2-enedioic acid",TRUE
+"2-amino-5-formylamino-6-(1-D-ribosylamino)pyrimidin-4(3H)-one 5'-phosphate",TRUE
+"5'-S-methyl-5'-thioinosine",TRUE
+"L-lactyl-2-diphospho-5'-guanosine",TRUE
+"(4R,12bS)-9-methoxy-3-methyl-1,2,4,6,7a,13-hexahydro-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one",FALSE
+"cis-1,6-dihydroxy-4-methylcyclohexa-2,4-dienecarboxylic acid",FALSE

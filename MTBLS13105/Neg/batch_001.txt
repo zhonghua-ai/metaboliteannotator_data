@@ -1,0 +1,331 @@
+(+/-)-2-Hydroxy-4-(methylthio)butanoic acid	11427
+(-)-Bornyl acetate	93009
+(-)-Catechin gallate	6419835
+(+/-)-Conen	93117
+(+/-)-Currayangine	375143
+(-)-Jasmonoyl-L-isoleucine	5497150
+(1R,6R)-6-Hydroxy-2-succinylcyclohexa-2,4-diene-1-carboxylate	5287432
+(1xi,3xi)-1,2,3,4-Tetrahydro-1-methyl-beta-carboline-3-carboxylic acid	73530
+(2,5-Dioxopyrrolidin-1-yl) 5-(2-hydroxyethoxy)-4-oxopentanoate	127583
+(2,6-Dioxo-3H-purin-9-yl) pyridine-3-carboxylate	57002623
+(2E)-Piperamide-C5:1	12073743
+(2S)-2-Butanol O-[b-D-Apiofuranosyl-(1->6)-b-D-glucopyranoside]	131753087
+(3beta,5alpha,6beta,24R)-Stigmastane-3,5,6-triol	3036251
+(3beta,5alpha,6beta,24R)-Stigmastane-3,5,6-triol	634760
+(3beta,5alpha,6beta,24R)-Stigmastane-3,5,6-triol	145453484
+(3E)-3,7-Dimethyl-3-octene-1,2,6,7-tetrol	15885840
+(4-Methoxynaphthalen-1-yl)(1-pentyl-1H-indol-3-yl)methanone	10547208
+(5Z,8Z)-tetradecadienoylcarnitine	71464539
+(9Z,12Z)-3-hydroxyhexadecadienoylcarnitine	71464484
+(R)-2-Hydroxy-7,8-dimethoxy-2H-1,4-benzoxazin-3(4H)-one 2-glucoside	77195087
+(R)-Isomucronulatol	10380176
+(S)-3-Mercaptohexyl butyrate	76961376
+(S)-Leucic acid	83697
+(x)-2-Heptanol glucoside	14138808
+(Z)-myristoleoylcarnitine	90659872
+(Z)-Resveratrol 3-(6''-sulfoglucopyranoside)	131752142
+1-(11Z-eicosenoyl)-glycero-3-phosphate	52929759
+1-Acetoxy-4,6-tetradecadiene-8,10,12-triyne	15558632
+1-Deoxy-D-xylulose	9548569
+1-Hydroxy-2-(N-acetylcysteinyl)-3-butene	3081303
+1-Hydroxy-6-methoxypyrene	9543292
+1-Methoxyphenazine	76137
+1-nonadecanoyl-glycero-3-phosphate	44575059
+1-O-Galloylglycerol	5317465
+1-Octen-3-yl glucoside	73817234
+1-palmitoyl-sn--glycero-3-phospho-D-myo-inositol	71296207
+1-Pyrenebutyric acid	76977
+1-Stearoylglycerophosphoserine	74819135
+1-Thiocyanato-4-(methylthio)butane	89295500
+1,1-Bis(4-chlorophenyl)ethylene	94775
+1,1,1,2,2-Pentafluoro-7-phenylheptan-3-one	24995215
+1,2,3,4-Tetrahydro-b-carboline-1,3-dicarboxylic acid	151564
+1,3,7,12-Tetrahydroxycholan-24-oic acid	194158
+10-Hydroxy-8-nor-2-fenchanone glucoside	85249407
+10,20-Dihydroxyeicosanoic acid	14259007
+11'-Carboxy-alpha-chromanol	53481451
+12a-Hydroxy-3-oxocholadienic acid	53477691
+13,14-Dihydro PGF-1a	5311239
+13,14-Dihydro-15-keto-20-ethyl prostaglandin f2alpha	5311236
+13,14-Dihydro-15-keto-20-ethyl prostaglandin f2alpha	5354032
+14,15-Epoxyeicosa-5z-enoic acid	25218004
+14,15-Epoxyeicosa-5z-enoic acid	156963191
+15(S)-Hydroxyeicosatrienoic acid	91578341
+16alpha-Fluoroestradiol	10401972
+16beta-OH-Dhea sulfate	168847
+17beta-hydroxy-5beta-estran-3-one	21634212
+18-carboxy dinor Leukotriene B4	6438938
+18-carboxy dinor Leukotriene B4	53393937
+18-carboxy dinor Leukotriene B4	52195752
+18-carboxy dinor Leukotriene B4	131770432
+18-carboxy dinor Leukotriene B4	166639164
+19,20-DiHDPA	16061148
+2-(3-Carboxy-3-aminopropyl)-L-histidine	440342
+2-(3-Hydroxyphenyl)ethanol 1'-glucoside	75586327
+2-[4-(3-Hydroxypropyl)-2-methoxyphenoxy]-1,3-propanediol	10264377
+2-Amino-7-methoxy-3H-phenoxazin-3-one	5251220
+2-Aminobenzylstatine	66742368
+2-Deoxy-D-glucopyranose 6-phosphate	440992
+2-Docosanamidoacetic acid	21445006
+2-Ethoxy-6-methylpyrazine	104421
+2-glyceryl-Prostaglandin H2	24778491
+2-Hydroxy-4-methylthiobutyric acid	11491941
+2-Hydroxydecanoate	21584721
+2-Hydroxyhexadecanoic acid	92836
+2-Isopropylphenol	6943
+2-Methylpentanedioic acid	12046
+2-O-Caffeoyltartronic acid	131752962
+2-octanamidoacetic acid	84290
+2-Piperidinecarboxamide, 1-butyl-N-(4-hydroxy-2,6-dimethylphenyl)-	162660
+2-Propenyl 1-(propylsulfinyl)propyl disulfide	131751980
+2-trans-O-Feruloylglucaric acid	157009906
+2,3-Butanediol glucoside	78171387
+2,3-Dkpgf1alpha	5283084
+2,4-Bis(2-methoxyethoxy)-1,3,5-triazine	126305
+2,4,6,8,10,12-Docosahexaenoic acid, ethyl ester	6440152
+2,4,6,8,10,12-Docosahexaenoic acid, ethyl ester	150680
+2,4,6,8,10,12-Docosahexaenoic acid, ethyl ester	71684638
+2,5-Dimethoxy-4-(ethylthio)phenethylamine	12074193
+2,6-Diaminopurine 2',3'-dideoxyriboside	64976
+2,8-Dihydroxyquinoline-beta-D-glucuronide	53481014
+2'-Deoxy-2'-methylenecytidine	3005913
+2'-Fluoro-2',3'-dideoxyinosine	135439441
+20-Cooh ltb4	5280877
+20-hydroxy-PGF2a	53477777
+24-Epibrassinolide	443055
+25-Hydroxyvitamin D3 3-sulfate ester	6438836
+28-Homodolicholide	13517132
+28-Homodolicholide	13517130
+28-Norbrassinolide	13845880
+3-(3,4-Dihydroxyphenyl)-1-propanol 3'-glucoside	85366474
+3-(3,4-Dihydroxyphenyl)lactic acid	439435
+3-(4-Chlorophenyl)-N-(pyridin-4-ylmethyl)adamantane-1-carboxamide	15604015
+3-[4-(1-Imidazolylmethyl)phenyl]-2-propenoic acid	5282440
+3-[4-(1-Imidazolylmethyl)phenyl]-2-propenoic acid	4646
+3-beta-D-Galactosyl-sn-glycerol	16048618
+3-Deoxyoctulosonic acid	119228
+3-epi-6-Deoxocastasterone	157009754
+3-ethylphenyl Sulfate	86290012
+3-Hydroxy-4-(4-hydroxyphenyl)-1H,3H-naphtho[1,8-cd]pyran-1-one	11033651
+3-Hydroxy-4-isopropylbenzyl alcohol 3-glucoside	85300726
+3-hydroxyarachidonoylcarnitine	71464596
+3-hydroxybutyrylcarnitine	71464477
+3-hydroxymyristoylcarnitine	71464541
+3-hydroxypentadecanoic acid	182089
+3-hydroxyropivacaine	93486072
+3-Hydroxytetradecanedioic acid	20848956
+3-Mercaptolactate	9833951
+3-Mercaptolactate	134160333
+3-Sulfopropyl methacrylate	159157
+3,4-Dihydroxy-2-hydroxymethyl-1-pyrrolidinepropanamide	85303757
+3,4-Dimethyl-5-pentyl-2-furandecanoic acid	85564630
+3,4-Dimethyl-5-pentyl-2-furannonanoic acid	13963865
+3,5-Dihydroxyphenylvaleric acid sulfate	156960871
+3,5,6-Trihydroxy-5-(hydroxymethyl)-2-methoxy-2-cyclohexen-1-one	195955
+3'-Deaminofusarochromanone	15225568
+3'-O-Methylcatechin	14332899
+3',4'-DIMETHOXYFLAVONE	688674
+3alpha,7alpha-Dihydroxy-5beta-cholestanate	5284239
+3alpha,7alpha-Dihydroxy-5beta-cholestanate	440384
+3beta-Hydroxypregn-5-en-20-one sulfate	105074
+3beta,7alpha-Dihydroxy-5-cholestenoate	3081084
+3H-Indazol-3-one	13340482
+4-((6-Methoxyquinolin-8-yl)amino)pentanoic acid	127542
+4-(2-Amino-3-hydroxyphenyl)-2,4-dioxobutanoate	21145116
+4-(Glutamylamino) butanoate	23724570
+4-[(2,4-Dihydroxy-3,3-dimethylbutanoyl)amino]butanoic acid	2527
+4-Azaspiro[bicyclo[2.2.2]octane-2,2'-[1,4]oxazolidine]-5'-one	9852730
+4-cholesten-7alpha,12alpha,26-triol-3-one	24755528
+4-Dihydroboldenone	12133279
+4-Galactosylxylose	18799101
+4-Galactosylxylose	10267499
+4-Hydroxy-(3',4'-dihydroxyphenyl)-valeric acid	52920332
+4-Hydroxy-5-(3',4'-dihydroxyphenyl)-valeric acid 4'-sulfate	156960872
+4-Hydroxyphenylacetylglutamic acid	440731
+4-methoxy-3-(sulfooxy)benzoic acid	131839509
+4,6-O-Ethylidene-D-glucose	114511
+4'-Methylepicatechin 7-sulfate	71579292
+5-(3',4'-Dihydroxyphenyl)-gamma-valerolactone 4'-sulfate	101913834
+5-(8,11-Pentadecadienyl)-1,3-benzenediol	11702450
+5-Acetyl-2,3-dihydro-1,4-thiazine	526853
+5-Heptadecyl-1,3-benzenediol	181700
+5-Hydroxyisourate	250388
+5,6-Dihydroxyprostaglandin F1a	6439819
+5,7-Megastigmadien-9-ol glucoside	131753017
+5alpha-Androstane-3beta,7alpha,17beta-triol	161274
+5alpha-Cyprinol	160665
+5alpha-Pregnan-3beta,20beta-diol 20-sulfate	156960896
+5H-Cyclopentapyrazine	12306192
+6-Gingesulfonic acid	126890
+6,7-Dimethoxy-7-epirosmanol	131751086
+6alpha-hydroxy-castasterone	15542699
+6H,8H-3,4-Dihydropyrimido(4,5-c)(1,2)oxazin-7-one	130855
+6Z-8-Hydroxygeraniol 8-O-glucoside	131751650
+7-(1-Imidazolyl)heptanoic acid	173117
+7-Amino-4-(trifluoromethyl)coumarin	100641
+7-Methyl-2-(2-furyl)-1,8-naphthyridine-4(1H)-one	13285535
+7a,12a-Dihydroxy-cholestene-3-one	21252277
+7alpha,12alpha-Dihydroxy-3-oxochol-4-enoate	5283996
+8-(3-Chlorostyryl)caffeine	5353365
+8-Deoxygartanin	392450
+9-Carboxymethoxymethylguanine	135508007
+9-Hydroxyrisperidone	115237
+9,10,13-TriHOME	5282965
+9(S)-HpODE	9548877
+Ala-Ala	5484352
+Ala-Glu-OH	128841
+Aldosine	57357510
+alpha-Isopropylmalate	77
+alpha-Isopropylmalate	6419726
+Alpha-N-Phenylacetyl-L-glutamine	92258
+Androstane-3,17-diol 17-sulfate	152682
+Androstanediol-17g	97041708
+Antcin K	53321283
+Argentine	442941
+Ascorbalamic acid	71437684
+Ascorbyl stearate	54725318
+Asparaginyl-Valine	7019993
+Aspartyl-Gamma-glutamate	131750735
+Aspartyl-Threonine	64896714
+Aspartyl-Threonine	22795536
+Aspartyl-Threonine	145453490
+B-Octylglucoside	62852
+Baccatin	101316887
+Baccatin	124222279
+Baccatin	146159444
+Baccatin	91895420
+Basilimoside	16655785
+Benzo(a)pyrene-3,6-quinone	18301
+beta-D-3-Ribofuranosyluric acid	131750925
+beta-dibutyrin	10177014
+Bis(2-ethylhexyl) hydrogen phosphate	9275
+Caffeic acid 3'-sulfate	102261219
+Caffeoyl C1-glucuronide	131753189
+Calenduloside E	176079
+candoxatrilat	443380
+cannabigerolate	54740349
+Carbocyclic thromboxane A2	5311387
+Catechin 3'-sulfate	102232874
+Celgosivir	60734
+Cellobioside	13889170
+Cer(d18:2(4E,14Z)/5-iso PGF2VI)	156997664
+Chakanoside I	91412699
+Chenodeoxycholic acid-3-beta-D-glucuronide	
+Chenodeoxycholylarginine	156963134
+Chenodeoxycholylaspartic acid	86146404
+Chenodeoxycholylhistidine	156963137
+Chenodeoxycholylmethionine	14622731
+Cholesteryl sulfate	65076
+Cholylleucine	85890799
+Cinncassiol C3	46173964
+Cinncassiol E	75144801
+Cinncassiol E	46173972
+Cinncassiol E	139031772
+Cinnzeylanol	44559448
+Cinnzeylanol	75069470
+Cinnzeylanol	119055147
+Cinnzeylanol	102004623
+Cinnzeylanol	11090292
+Cinnzeylanol	146159360
+cis-10-Hydroxylinalyl oxide 7-glucoside	85189026
+cis-3-Hexenyl b-primeveroside	131751183
+cis-4,7,10,13,16-Docosapentaenoic acid	
+cis-4,7,10,13,16,19-Docosahexaenoic acid	445580
+cis-7,10,13,16-Docosic acidtraenoic acid	
+Citbrasine	19093029
+Citric Acid	311
+Clidinium	2784
+Clobenzorex	735998
+Colupulone	373677
+Contignasterol	164397
+Coproporphyrin III	114935
+Corchoionol C 9-glucoside	13857517
+Corchorifatty acid F	
+D-alpha-Hydroxyglutaric acid	439391
+D-glycero-L-galacto-Octulose	18618152
+D-Xylonic acid	6602431
+Damascenone	62775
+Daumone	11471380
+Dehydroepiandrosterone 3-glucuronide	470824
+Demethylbellidifolin	5281626
+Deoxycholylglutamic acid	86114501
+Deoxycholylisoleucine	156963141
+Deoxycholyllysine	85794040
+Deoxycholylphenylalanine	156963139
+Deoxycholylvaline	156963144
+DG(5-iso PGF2VI/0:0/10:0)	157002603
+Dibutyl sulfosuccinate	423891
+Dibutylone	71308182
+Didesmethyl tocotrienol	5460702
+Dihydroconiferin	14427336
+Dihydroferulic acid 4-O-sulfate	187489
+Dihydrokainic acid	107883
+Dihydromaleimide beta-D-glucoside	77879498
+Dihydrosterigmatocystin	21596453
+Diisopropyl trisulfide	80046
+Dimethyl dimethoxy biphenyl	129712383
+Dinoseb acetate	17776
+Disodium succinate	9020
+Dithizone	657262
+DL-Mannitol	6251
+Docosatrienoic Acid	5312557
+Emorfazone	3221
+Enterolactone 3''-sulfate	156960884
+epiandrosterone sulfate	9929317
+Epijasminoside A	76551288
+Erinapyrone C	85125837
+Esculeogenin A	71306335
+Estradiol 17-sulfate	66429
+Ethyl beta-D-fructofuranoside	11769694
+Ethylhydrocupreine	87880
+FAHFA(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/13-O-18:2(9Z,11E))	131819631
+Flazine	5377686
+Furfuryl propyl disulfide	15743318
+Furocoumarinic acid glucoside	131750885
+Galactoarabinan	24847856
+gamma-Glu-Ile	22885096
+Ganoderiol C	15602259
+Gibberellin A125	101717694
+Gibberellin A21	101603106
+Gibberellin A39	21596346
+Gibberellin A39	14833726
+Gibberellin A74	156908049
+Glucaron	636372
+Glucose propionate	129695590
+Glucose propionate	156963414
+Glucuronic acid sulfate	129649922
+Glutamine pyruvate	129629480
+Glutamyl-glutamic acid	439500
+Glutamylleucylarginine	25217475
+Glycerol 1-(5-hydroxydodecanoate)	175553
+Glycerophosphoglycerol	439964
+Glycyl-L-histidine	7023107
+Glycyl-L-leucine	92843
+Glycyl-L-phenylalanine	92953
+Glycyl-Threonine	111257
+Goralatide	65938
+Hendecanoic acid	8180
+Hexanethioic acid S-propyl ester	538678
+Hexanoylglutamine	28880746
+Histidylvaline	7021871
+homo-gamma-Linolenic acid	5280581
+Hpmpa	72253
+Humilixanthin	135438590
+Hydrogenated MDI	
+Hydroxygenkwanin	5318214
+Hydroxynalidixic acid	160716
+Hydroxyprolyl-Asparagine	61158096
+Hydroxysteroid	235496
+Hypoglycin B	441445
+Imidazolone A	135879922
+Indole-3-acetic-acid-O-glucuronide	124202110
+Inproquone	71627
+Irisresorcinol	13845892
+Isolysergol	929091
+Isoniazid pyruvate	14123
+isorhamnetin 3-rutinoside-7-glucoside	44259369
+isovanillate	54706655
+Jasmolone glucoside	131751338
+Kuwanon D	3081548
+L-Agaridoxin	131750870
+

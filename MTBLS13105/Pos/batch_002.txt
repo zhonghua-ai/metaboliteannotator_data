@@ -1,0 +1,253 @@
+Glutaminyllysine	16047672
+Glutaminyllysine	71363012
+Glutamyllysine	14284556
+Glutamyllysine	7015704
+Glutamylproline	11218768
+Glutamylthreonine	18218202
+Glutamylthreonine	6998031
+Gly-pro-arg-pro	123681
+Glyceryl 2-acetate	641349
+Glyceryl methylmethacrylate	53732552
+Glycinamide, glycyl-L-prolyl-	456396
+Glycyl-prolyl-glutamic acid	3080768
+Glycylhydroxyproline	11862108
+Glycylprolylhydroxyproline	11778669
+Guanadrel	38521
+H-Arg-Lys-OH	6427006
+H-Arg-Lys-OH	88425318
+H-D-Trp-OH	9060
+H-D-Tyr-val-gly-OH	7023499
+H-gamma-Glu-Gln-OH	150914
+H-PHE-PHE-OH	6993090
+H-Val-Tyr-OH	7009555
+H-Val-Val-OH	107475
+Hept-5-enoylcarnitine	156962605
+Heptadecatrienal	6430107
+Heptanoylcarnitine	6426896
+Hexadecanoylpyrrolidine	247220
+Hexahydro-2',4-dimethylspiro[1,3-dithiolo[4,5-c]furan-2,3'(2'H)-furan]	56842125
+Hexamethylene bisacetamide	3616
+Hhcfu	188266
+Hirsutin	
+His-Pro	152322
+Histamine-betaxanthin	157010340
+Histidylalanine	101180
+Histidylglutamine	9900427
+Histidylglutamine	9903897
+Histidylprolineamide	193699
+Homocitrulline	65072
+Hydroquinone sulfate	14767563
+Hydroxyethyl retinamide	6437840
+Hydroxyprolyl-Isoleucine	61157357
+Ibuprofen Acyl-beta-D-glucuronide	163959
+Imidazotetrazine	66601537
+Imidazotetrazinone	66612531
+Indigo Carmine	2723854
+Indoximod	405012
+Isoamyl laurate	61386
+Isoleucyl-prolyl-proline	9949212
+Isomugineic acid	3085404
+Isouramil	77518
+Kinetensin 1-3	53481564
+Kyotorphin	123804
+L-Alanyl-L-tryptophan	85362
+L-alpha-Amino-1H-pyrrole-1-hexanoic acid	15800938
+L-beta-aspartyl-L-leucine	3549397
+L-beta-aspartyl-L-leucine	7016063
+L-Chlorozotocin	21117506
+L-Furosine	14497053
+L-Glycyl-L-Tryptophan	102763
+L-Glycyl-L-Valine	2724807
+L-Histidine trimethylbetaine	3083620
+L-isoleucyl-L-proline	444876
+L-phenylalanyl-L-proline	7020642
+L-Pyridosine	15664012
+L-Tyrosinemethylester	
+L-Valyl-L-phenylalanine	6993120
+Laccarin	136927122
+Lactarazulene	3083592
+Lanceolatin C	689051
+Lauroyl peroxide	7773
+Leu-leu-ome	7016877
+Leu-Thr	10353878
+Leucylleucine methyl ester	7016877
+Lidamidine	47510
+Limazocic	65963
+Linoleamide MEA	5283446
+Linoleylanilide	6437086
+Lipoyllysine	161338
+Lisdexamfetamine	11597698
+LPA(18:1)	
+Lysinoalanine	29269
+LysoPA(P-16:0/0:0)	52929772
+LysoPC(14:0/0:0)	460604
+LysoPE(14:0/0:0)	9547070
+LysoPE(15:0/0:0)	52925150
+LysoPE(16:1(9Z)/0:0)	52925129
+Lysylasparagine	11219156
+Lysyllysine	128837
+Lysylphenylalanine	151410
+Lysylproline	171204
+Lysylvaline	6992341
+m-Tolualdehyde	12105
+Malonylcarnitine	91825606
+Marasmone	14433031
+Margaroylglycine	17937508
+Masoprocol	71398
+Medroxalol	41835
+Melanostatin	92910
+Melatonin radical	131769813
+Melleolide	158276
+METALDEHYDE	61021
+METFORMIN	4091
+Methionyl-Proline	11893572
+Methylglutaric acid	12284
+Methylhydroxygliclazide	192219
+Methylphosphate	13130
+MG(0:0/15:0/0:0)	537297
+MG(0:0/18:0/0:0)	79075
+MG(0:0/18:1(9Z)/0:0)	5319879
+MG(0:0/18:2(9Z,12Z)/0:0)	5365676
+MG(0:0/19:0/0:0)	46932505
+MG(0:0/20:1(11Z)/0:0)	53480963
+MG(0:0/22:5(7Z,10Z,13Z,16Z,19Z)/0:0)	53480971
+MG(0:0/i-17:0/0:0)	131779639
+MG(18:1(11Z)/0:0/0:0)	53480977
+MG(18:2(9Z,12Z)/0:0/0:0)[rac]	5283469
+MG(20:2(11Z,14Z)/0:0/0:0)	53480983
+MG(a-21:0/0:0/0:0)[rac]	131779642
+MG(i-18:0/0:0/0:0)	92939095
+MG(P-18:0/0:0/0:0)	11824075
+Minoxidil	4201
+Monolaurin	14871
+Monopalmitin	14900
+Monopropionylcadaverine	194207
+Moracin L	118726654
+Musk ambrette	6753
+N-(1-Hydroxypropan-2-yl)icosa-5,8,11,14-tetraenamide	1293
+N-(1-Hydroxypropan-2-yl)icosa-5,8,11,14-tetraenamide	5353256
+N-(1-Naphthyl)ethylenediamine	15107
+N-(2,14-Eicosadienoyl)piperidine	101652057
+N-(2,6-Dimethylphenyl)-2-(piperazin-1-yl)acetamide	2608606
+N-(4-Amino-2,5-diethoxyphenyl)benzamide	67108
+N-(4-Aminobenzoyl)-L-glutamic acid	196473
+N-[(Ethoxycarbonyl)methyl)-p-menthane-3-carboxamide	11615984
+N-Acetyl-S-methylcysteine	13893975
+N-Acetyl-S-methylcysteine	306124
+N-Acetylaminooctanoic acid	95555
+N-acetylarginine	67427
+N-Acylsphinganine	16755624
+N-Arachidonoyl Threonine	87748065
+N-Benzylpalmitamide	11198769
+N-Docosahexaenoyl Asparagine	
+N-Eicosapentaenoyl Asparagine	156963086
+N-formylanthranilic acid	101399
+N-Lauroyl Glutamine	4149210
+N-Lauroyl Proline	10108670
+N-Lauroyl Proline	93887
+N-Lauroylglycine	346152
+N-Linoleoyl Leucine	87721537
+N-Linoleoyl Leucine	89824815
+N-Linoleoyl Valine	52922069
+N-Monodesmethyl-rizatriptan	11742124
+N-Myristoyl Lysine	18606615
+N-Myristoyl Lysine	5129092
+N-Myristoyl Proline	10245787
+N-Nervonoyl Alanine	156963101
+N-Nervonoyl Serine	156963114
+N-Oleoyl-L-Serine	44190514
+N-Palmitoyl Lysine	9821462
+N-Palmitoyl tyrosine	6710112
+N-Palmitoyl Valine	11348810
+N-Stearoyl Aspartic acid	21201024
+N-Stearoyl Aspartic acid	15546269
+N-Stearoyl Leucine	22904230
+N'-Formylkynurenine	910
+N'-nitrosoanabasine	14335
+N6-Etheno 2'-deoxyadenosine	10945668
+N6,N6,N6-Trimethyl-L-lysine	440120
+Natsudaidain	3084605
+Neodunol	119025642
+Neodunol	44257431
+Niazirin	129556
+Nicotinic acid riboside	161233
+Nigellidine	136828302
+Nordihydrocapsiate	9817607
+Norecasantalal	85861297
+Norfloxacin	4539
+O-methylmalonylcarnitine	71464478
+O-Propanoylcarnitine	188824
+Octaethyleneglycol monododecyl ether	123921
+olomoucine	4592
+omega-Cyclohexylundecanoic acid	192796
+Oxidized Latia luciferin	
+p-Hydroxyphenobarbital	9785
+Palmitic amide	69421
+Paradol	94378
+Perilla ketone	68381
+Perindoprilat	72022
+Persicaxanthin	14192308
+Persicaxanthin	131751641
+Phaeophorbide b	135770374
+Pi-Methylimidazoleacetic acid	6451814
+Pipercitine	12575258
+Polyporusterone B	
+Polyribosylribitolphosphate	
+Ponicidin	124223327
+Primapterin	135764911
+Pristanoylglycine	53481664
+Pro-Pro	11622593
+Prolyl-Arginine	151004
+Prolyl-Histidine	9856353
+Prolyl-tyrosine	152264
+Prolylhydroxyproline	11902893
+Propofol glucuronide	71751823
+S-(2-Methylbutanoyl)-dihydrolipoamide	440565
+S-Japonin	101316797
+S-Japonin	131751866
+Sarmentine	6440616
+Semilepidinoside A	100927769
+Serylproline	4369021
+Serylvaline	7020159
+Soyasapogenol C	3083637
+Stearoylethanolamide	27902
+Stearylcarnitine	129664658
+Succinic acid monoethyl ester	70610
+Sulfuretin	5281295
+Talinolol	68770
+Tanakamine	101417302
+Taurine	1123
+Tetracosyl ferulate	14238617
+Tetradecanoylcarnitine	53477791
+Tetraethylene glycol monododecyl ether	78933
+Tetrahydro-beta-carboline	107838
+Tetrahydropersin	15373144
+Therafectin	9798098
+Thiodi-glycolic acid	450430
+Threoninyl-Gamma-glutamate	131750786
+Threonylhistidine	9943049
+Threonyllysine	23191549
+Threonyllysine	10332210
+Threonylproline	9834371
+Threonylvaline	7020902
+trans-urocanate	5460052
+Tranylcypromine	5530
+TRIA-662	457
+Tricholein	21580214
+Tridecanoylglycine	45357453
+TRPM8 agonist WS-3	62907
+Tyrosyl-Cysteine	562177
+Tyrosyl-Tyrosine	5057430
+Tyrosyl-Tyrosine	70590
+Undeca-2,5,8-trienoylcarnitine	156961727
+Valerenic acid	6440940
+Valylaspartic acid	7009608
+Valylhistidine	7408625
+Valyllysine	168058
+Valylproline	9837272
+Vertilmicin	52948322
+Vitamin E	14985
+Xylitol	6912
+Zhebeinone	167691
+Zhebeinone	5320446
+

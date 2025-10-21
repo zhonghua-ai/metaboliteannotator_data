@@ -1,0 +1,172 @@
+LysoPE(20:4(8Z,11Z,14Z,17Z)/0:0)	53480952
+Lysylphenylalanine	151410
+m-Mentha-1(6),8-diene-3-ol	
+Man(a3)Man(b4)GlcNAc	
+ManNAc	439281
+Mead acid	5312531
+methyl 2-(9,10a-dihydroxy-4a-methoxy-1-methyl-5,10-dioxo-3,4-dihydro-1H-benzo[g]isochromen-3-yl)acetate	57509325
+Methyl 2-amino-3-phenylpropanoate	75737
+Methyl arachidonate	6421258
+Methyl cyclopent-2-ene-1-carboxylate	12856946
+methylgraviphane	44419741
+MG(18:2/0:0/0:0)	
+MGMG(18:3/0:0)	
+Monoelaidin	5364833
+Musacin D	10558823
+Myrtenyl isovalerate	5319992
+N-(2-methoxy-5-methylphenyl)-2-[2-oxo-4-(2-1,2,3,4-tetrahydroisoquinolylcarbon yl)hydroquinolyl]acetamide	25287384
+N-(2,4-difluorophenyl)-2-[2-oxo-4-(N-propylcarbamoyl)hydroquinolyl]acetamide	25238676
+N-(3-chloro-4-fluorophenyl)-2-(4-hydroxyquinazolin-2-ylthio)acetamide	135413107
+N-(4-chlorophenyl)-2-[6-hydroxy-2-(3,4,5-trimethoxyphenyl)-3-azabicyclo[4.4.0] dec-3-yl]acetamide	4859683
+N-[1-(2,2-dimethylpropanoyl)(6-1,2,3,4-tetrahydroquinolyl)](3,4,5-trimethoxyph enyl)carboxamide	17234107
+N-[2-(4-chlorophenoxy)ethyl]-2-purin-6-ylthioacetamide	46786173
+N-[2-(5-methoxy-2-methylindol-3-yl)ethyl](4-methyl-3-nitrophenyl)carboxamide	1260272
+N-[4-[(9S,13R)-16-hydroxy-7,9,13-trimethyl-5-oxapentacyclo[10.8.0.02,9.04,8.013,18]icosa-6,18-dien-6-yl]-2-methylbutyl]acetamide	
+N-[5-(tert-butyl)(1,3,4-thiadiazol-2-yl)]-3-(3,4,5-trimethoxyphenyl)propanamid e	28246619
+N-{(1E)-2-[3-methoxy-4-(phenylmethoxy)phenyl]-1-azavinyl}-3-[(3,5-dioxo(2H,4H- 1,2,4-triazin-6-yl))amino]propanamide	6862657
+N-{2-[(6,7-dimethoxyisoquinolyl)methyl]-4,5-dimethoxyphenyl}(3,4,5-trimethoxyp henyl)carboxamide	2038557
+N-{4,5-dimethoxy-2-[2-(methoxycarbonylamino)ethyl]phenyl}(3,4-dimethoxyphenyl) carboxamide	38112278
+N-cis-11,14-eicosadienoyl ethanolamine	5283444
+N-Cyclohexanecarbonyltetradecylamine	53394586
+N-cyclohexyl-2-[4-oxo-2-(3,4,5-trimethoxyphenyl)chromen-6-yloxy]acetamide	1695818
+N-Demethyltramadol	198555
+N-ethyl-N-Methylcathinone	43794825
+N-Formyl-4-amino-5-aminomethyl-2-methylpyrimidine	597195
+N-Hexanoylsphingosine	5702613
+n-isobutyl decanamide	3613503
+N-Isobutyl-(2E,4E)-octadecadienamide	9974234
+N-Methylcaprolactam	17369
+N-Methyldioctylamine	78202
+N-Nitrosomethylethylamine (NMEA)	25418
+N-Oleoyl Glycine	6436908
+N-Tetradecylamine	16217
+N-Undecanoylglycine	454092
+N,N-Dimethylaniline N-oxide	950
+N,N'-Diphenylguanidine	7594
+N'-[(1E)-2-(3,4,5-trimethoxyphenyl)-1-azavinyl]-N-(3,4-dimethylphenyl)butane-1 ,4-diamide	9665550
+N(6)-methyl-AMP	16760025
+N/A	
+NCIOpen2_009385	3376410
+Neobonaspectin B	
+Neocrotocembranal	10827094
+Nepetidone	21672691
+Nepitrin	120742
+nona-1,3-diene	5352755
+NSC117457	272760
+NSC797974	85842988
+O-Arachidonoyl Glycidol	11164295
+O-Arachidonoyl Glycidol	53394706
+O-Arachidonoyl Glycidol	87425825
+O-Arachidonoyl Glycidol	168312039
+O-Arachidonoyl Glycidol	124670213
+O1CC2C3C(C)C1OC2(C)C(O)C3	
+OAC3	2814506
+Octadecanamide	31292
+Octadecyl-trimethylammonium	
+Octicizer	14716
+Oleoylcarnitine	6441392
+Oleoylethanolamide	5283454
+Oprea1_865145	2728417
+Oxacyclotridecan-2-one	70354
+p-Dimethylaminophenyl thiocyanate	23540
+p-Hydroxymethylphenylhydrazine	135538
+p-Methoxystyrene	12507
+Pachyaximine A	44358210
+Pachyaximine A	75015155
+Pachyaximine A	146156856
+Palmarumycin JC2	
+Palmitic acid	985
+Palmitic amide	69421
+Palmitoyl N-Isopropylamide	
+PAz-PC	46907870
+PC(16:0/18:1)	
+PC(16:0/20:5)	24778723
+PC(16:1/18:1)	52922228
+PC(17:1(10Z)/0:0)	42607442
+PC(18:0/14:0)	3082163
+PC(18:0/20:4)	52923291
+PC(18:1/14:0)	24778931
+PC(18:1/18:1)	10350317
+PC(18:1/18:2)	24778716
+PE(16:0/0:0)	9547069
+PE(16:0/18:3(6Z,9Z,12Z))	52924922
+PE(16:1(9Z)/18:1(11Z))	53479596
+PE(18:1(9Z)/0:0)	9547071
+PE(20:2(11Z,14Z)/0:0)	52925140
+Penta-1,3-diene	15301
+Persin	6443027
+pestalotioprolide A	
+Phe Glu	
+Phe-Thr	10445608
+Phenylalanylhistidine	152198
+Phenylalanylserine	193508
+Phenylalanyltryptophan	134906
+Phenylmethylsulfonyl fluoride	4784
+Phosphocreatine	9548602
+Platifillin	163587
+Pro Asp	
+Pro-CDCA	
+Pro-Pro	11622593
+Prolylhydroxyproline	11902893
+Prosopine	44517938
+Prostaglandin A1	5281912
+PS(18:2(9Z,12Z)/0:0)	52926279
+Pseudoanisatin	44566790
+Pseudoconhydrine	120641
+Pyridoxine phosphate	1055
+PyroGlu-Glu	60831813
+PyroGlu-Ile	21405068
+PyroGlu-Tyr	23422547
+quassidine G	
+Quinoline-2-methanol acetate	273161
+Riboflavine 5'-phosphate	643976
+Rotundine A	10728239
+Rubschisandrin	174277
+S-Adenosylhomocysteine	439155
+SCHEMBL10213257	14993215
+SCHEMBL107180	66598964
+SCHEMBL1092940	23264481
+Schizandrin C	443027
+Secocularidine	44559879
+Ser Leu	
+Sinocrassoside A1	
+Sinularic acid A	6443380
+Smardaesidin G	56599466
+Smilagenin	91439
+Stearic acid amide	31292
+Subamolide C	16104908
+Sulpinine A	15160829
+Sylvestroside	
+Terpendole E	10094631
+Tetrabutylammonium	16028
+Tetradecyl-trimethylammonium	
+TFMPP	4296
+thujopsenone	
+Timonacic	9934
+Trachelanthine	10523
+Tri-N-octyl trimellitate	6960
+TRIISOBUTYL PHOSPHATE	31355
+Trioctyl phosphate	15733
+Tris(2-chloroisopropyl)phosphate	26176
+Tris(Tert-Butylphenyl) Phosphate	3034371
+Trp Leu	
+Tschimganidin	20841345
+Tyr Leu	
+Tyrosyltyrosine	70590
+UDP	6031
+UDP-GlcNAc	445675
+UDP-GlcNAc	16069658
+UDP-GlcNAc	102058775
+UDP-GlcNAc	16667373
+Undecane-2,5-dione	81489
+Val Ala	
+Val Phe	
+Valylarginine	444523
+Verticine	131900
+Vinylamycin	70678757
+Vitamin E succinate	20353
+Vulgarone A	73809947
+Xanthylic acid	73323
+xestocyclamine A	
+Zarzissine	6400641
+

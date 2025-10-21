@@ -1,0 +1,384 @@
+sn-glycerol 3-phosphate
+5-oxo-L-proline
+trans-aconitic acid
+L-citrulline
+1-methyluric acid
+D-gluconic acid
+S-adenosyl-L-homocysteine
+glycodeoxycholic acid
+UDP-alpha-D-galactose
+NAD zwitterion
+cysteic acid
+L-arginine
+L-allopyranose
+3-(4-hydroxyphenyl)lactic acid
+citric acid
+3-(indol-3-yl)lactic acid
+gamma-Glu-Ala
+pseudouridine
+Glucosamine-1P
+keto-D-fructose 6-phosphate
+16-hydroxyhexadecanoic acid
+linoleic acid
+xanthosine
+cholesterol sulfate
+taurochenodeoxycholic acid
+hypotaurine
+mesaconic acid
+trans-urocanic acid
+O-phosphoethanolamine
+orotic acid
+dihydroxyacetone phosphate
+(2S)-2-isopropylmalic acid
+N-benzoylglycine
+D-mannitol
+N-acetyl-beta-D-galactosamine
+D-mannitol 1-phosphate
+glycocholic acid
+UDP-N-acetyl-alpha-D-glucosamine
+glutathione disulfide
+3'-dephospho-CoA
+creatine
+L-isoleucine
+L-ornithine
+hypoxanthine
+4-hydroxybenzoic acid
+9H-xanthine
+L-histidine
+(S)-3-phenyllactic acid
+N-acetyl-L-aspartic acid
+2-dehydro-3-deoxy-D-gluconic acid
+L-tryptophan
+D-ribulose 5-phosphate
+beta-L-fucose 1-phosphate
+beta-D-fructofuranose 1-phosphate
+inosine
+trans-vaccenic acid
+guanosine
+arachidonic acid
+CDP-choline(1+)
+myristoyl-CoA
+catechol
+L-valine
+L-threonine
+adenine
+L-phenylalanine
+1-methyl-7H-xanthine
+7,9-dihydro-1H-purine-2,6,8(3H)-trione
+alpha-D-glucosamine 6-phosphate
+gamma-Glu-Glu
+N-acetyl-D-glucosamine 6-phosphate
+N-acetylneuraminic acid
+alpha-D-Glcp-(1->4)-alpha-D-Glcp-(1->4)-D-Glcp
+L-serine
+L-aspartic acid
+meso-tartaric acid
+3-hydroxy-3-methylglutaric acid
+N-carbamoyl-L-aspartic acid
+6-phospho-D-gluconic acid
+glutathione
+alpha-D-glucosyl-(1->4)-alpha-D-mannose
+ADP-D-ribose
+taurine
+(S)-2-hydroxyglutaric acid
+1,7-dimethyluric acid
+hexadecanoic acid
+N(2)-phenylacetyl-L-glutamine
+all-cis-5,8,11,14,17-icosapentaenoic acid
+succinic acid
+malic acid
+cis-caffeic acid
+(R)-pantothenic acid
+allantoin
+N-acetyl-L-glutamic acid
+uridine 5'-monophosphate
+L-methionine S-oxide
+myo-inositol
+taurolithocholic acid
+carnosine
+anserine
+alpha-D-galactose 1-phosphate
+L-saccharopine
+cytidine 5'-monophosphate
+L-cystine
+Tetrahydrocorticosterone
+NADP zwitterion
+glutaryl-CoA
+propynoic acid
+rutin
+coproporphyrin III
+pyruvic acid
+P(1),P(4)-bis(5'-guanosyl) tetraphosphate
+propanoyl phosphate
+isethionic acid
+2-keto-3-deoxy-L-galactonic acid
+xylitol
+alpha-D-sedoheptulopyranose 7-phosphate
+L-lyxonic acid
+2,4-dihydroxyhept-2-enedioic acid
+D-glucaric acid
+beta-alanyl-L-lysine
+L-glutamic acid
+3-(beta-D-ribofuranosyl)uric acid
+adenosine 5'-monophosphate
+ophthalmic acid
+alpha-D-Glcp-(1->3)-L-Rhap
+CDP-ethanolamine
+bis(1L-myo-inositol) 3,1'-phosphate 1-phosphate
+L-dopaquinone
+L-arabinonic acid
+D-glucurono-6,3-lactone
+D-fructopyranose
+beta-alanyl-L-arginine
+D-gulonic acid
+1-deoxy-D-altro-heptulose 7-phosphate
+N(1)-(5-phospho-D-ribosyl)glycinamide
+S-formylglutathione
+glycerophosphatidylethanolamine
+L-glutamic 5-semialdehyde
+N-formimidoylglycine
+butynedioic acid
+N(2)-acetyl-L-ornithine
+4-methyl-L-glutamic acid
+(N(omega)-L-arginino)succinic acid
+L-Alanyl-gamma-D-glutamyl-L-lysine
+acetylpyruvic acid
+D-xylopyranose
+D-lysopine
+glutaurine
+sucrose
+O-acetylhomoserine
+L-xylonic acid
+(2S,4S)-4-hydroxy-2,3,4,5-tetrahydrodipicolinate(2-)
+D-lysine
+alpha-D-galactosyl-(1->3)-1D-myo-inositol
+L-threonylcarbamoyladenylate
+sulfoacetaldehyde
+tauropine
+4-(L-gamma-glutamylamino)butanoic acid
+2,4-diacetamido-2,4,6-trideoxy-alpha-D-mannopyranose
+N(2)-succinyl-L-citrulline
+D-glyceric acid
+L-glyceraldehyde
+N-acetyl-beta-alanine
+uridine
+cytidine
+amidinoproclavaminic acid
+N(4)-(beta-N-acetyl-D-glucosaminyl)-L-asparagine
+melibiitol
+D-nopaline
+Tyr-Arg
+N,N-dimethylethanolamine phosphate
+L-cysteine
+D-galactonic acid
+(2R)-homocitric acid
+N-methyl-2-oxoglutaramic acid
+N-acetyl-D-glucosamine
+9-riburonosylhypoxanthine
+beta-Asp-Arg
+5'-S-methyl-5'-thioinosine
+5-amino-1-(5-phospho-beta-D-ribosyl)imidazole
+ADP alpha-D-glucoside
+(S)-lactic acid
+N-(carboxymethyl)-D-alanine
+N(omega),N(omega)-dimethyl-L-arginine
+3-dehydroquinic acid
+marmesin
+N-acetyl-D-galactosamine 6-phosphate
+8-phospho-3-deoxy-D-manno-oct-2-ulosonic acid
+2-(alpha-D-mannosyl)-3-phosphoglyceric acid
+maltose 1-phosphate
+gamma-glutamyltyramine
+adenosine
+N-[(R)-4-phosphopantothenoyl]-L-cysteine
+nebularine
+(2S)-2-[(R)-1-carboxyethylamino]pentanoic acid
+2-deoxy-scyllo-inosamine
+L-gamma-glutamyl phosphate
+Indole-3-acetyl-epsilon-L-lysine
+L-4-Hydroxyphenylglycyl-L-arginine
+sphingosine 1-phosphate
+oxaloacetic acid 4-methyl ester
+(S)-oxalosuccinic acid
+sulfoacetic acid
+3-phospho-D-glyceric acid
+4-oxoglutaramate
+2-hydroxy-4-oxobutane-1,2,4-tricarboxylic acid
+nitrilotriacetic acid
+(3E)-4-(2-hydroxyphenyl)-2-oxobut-3-enoic acid
+6-O-acetyl-beta-D-glucose
+L-asparagine
+N(5)-(L-1-carboxyethyl)-L-ornithine
+O-phospho-L-serine
+psoralen
+S-(2,2-Dichloro-1-hydroxy)ethyl glutathione
+Formylisoglutamine
+beta-D-fructofuranose
+L-arogenic acid
+2-(alpha-D-mannosyl)-D-glyceric acid
+N(2),N(5)-dibenzoyl-L-ornithine
+L-tyrosine
+N-acetylmuramic acid 6-phosphate
+(S)-4-amino-5-oxopentanoic acid
+N(2)-succinyl-L-arginine
+Cysteinyldopa
+cephalosporin C
+UDP-4-dehydro-6-deoxy-alpha-D-glucose
+D-mannonic acid
+17-O-acetylnorajmaline
+fructoselysine 6-phosphate
+CMP-2-aminoethylphosphonate
+cellotriose
+(R)-2-O-sulfolactic acid
+cycasin
+alpha,alpha-trehalose-2-sulfate
+4-methoxybenzoic acid
+D-octopine
+(R)-4'-phosphopantothenic acid
+Dihydrozeatin riboside
+serine
+fumaric acid
+N-formimidoyl-L-glutamic acid
+L-kynurenine
+[(2R,3S,4R,5R)-3,4-dihydroxy-5-pyrimidin-1-ium-1-yl-tetrahydrofuran-2-yl]methyl dihydrogen phosphate
+Glutathione episulfonium ion
+Ac-Asp-Glu-Glu
+2-Hydroxy-3-methylbenzalpyruvate
+LL-2,6-diaminopimelic acid
+(-)-quinic acid
+5-hydroxy-N-formylkynurenine
+cis-4-(8-Hydroxypyren-7-yl)-2-oxobut-3-enoate
+5-hydroxymethyldeoxycytidylic acid
+N,N'-diacetylchitobiose
+1D-myo-inositol 2-(L-cysteinylamino)-2-deoxy-alpha-D-glucopyranoside
+D-citramalic acid
+L-alanyl-L-glutamic acid
+(1s,4s)-prephenic acid
+gamma-L-Glutamyl-L-2-aminobutyrate
+pseudouridine 5'-phosphate
+CDP-glycerol
+4-hydroxyphenylglyoxylic acid
+pyridoxine
+phenylacetylglycine
+N(5)-phenyl-L-glutamine
+5'-phosphoribosyl-N-formylglycinamide
+N-acetyl-beta-D-glucosaminylamine
+N(6)-(dimethylallyl)adenosine 5'-triphosphate
+oxalic acid
+beta-alanine
+3,4-dihydroxybenzoic acid
+3-phosphonooxypyruvic acid
+L-citramalic acid
+5-hydroxyisouric acid
+4-Carboxy-2-hydroxy-6-methoxy-6-oxohexa-2,4-dienoate
+4-carboxy-2-hydroxy-cis,cis-muconic acid
+L-gamma-glutamyl-L-cysteine
+S-(Indolylmethylthiohydroximoyl)-L-cysteine
+6-tuliposide B
+(7S)-salutaridinol
+N1-Acetyl-tabtoxinine-beta-lactam
+L-lactyl-2-diphospho-5'-guanosine
+2-(1-hydroxyethyl)thiamine diphosphate
+Bis(glutathionyl)spermine
+dihydrozeatin
+beta-citrylglutamic acid
+1-(sn-glycero-3-phospho)-1D-myo-inositol
+1-methyladenosine
+deacetoxycephalosporin C
+methyl 2-O-alpha-L-fucopyranosyl-beta-D-galactoside
+ureidoperacrylic acid
+chavicol
+5-(4-acetoxybut-1-ynyl)-2,2'-bithiophene
+N-4-hydroxyphenylacetylglutamic acid
+S-(Formylmethyl)glutathione
+Acetyl-maltose
+trans-4-coumaric acid
+trans-2-carboxybenzylidenepyruvic acid
+7-O-acetylsalutaridinol
+N-[(5S)-5-amino-5-carboxypentanoyl]-L-cysteinyl-D-valine
+CDP-1L-myo-inositol
+N-Succinyl-L,L-2,6-diaminopimelate
+dihydrofolic acid
+1-phospho-alpha-D-galacturonic acid
+5-guanidino-2-oxopentanoic acid
+3-hydroxy-2,4-dioxopentyl phosphate
+N(omega)-phospho-L-arginine
+dATP
+5-hydroxy-2-oxo-4-ureido-2,5-dihydro-1H-imidazole-5-carboxylic acid
+X-14847
+2-formamido-N(1)-(5-phospho-D-ribosyl)acetamidine
+stachyose
+2-hydroxy-3-(3-oxoprop-1-enyl)but-2-enedioic acid
+3-(4-oxo-4,5-dihydro-1H-imidazol-5-yl)propanoic acid
+2-hydroxy-3-carboxybenzylidenepyruvic acid
+isochorismic acid
+N(2)-succinyl-L-glutamic acid
+L-alanyl-gamma-D-glutamyl-meso-2,6-diaminoheptanedioate
+SAICAR
+trans-ferulic acid
+N-glycoloyl-beta-neuraminic acid
+cellobionic acid
+5-hydroxy-L-tryptophan
+salutaridine
+orotidine 5'-phosphate
+3-maleylpyruvic acid
+trans-coumaryl acetate
+oripavine
+L-2-succinylamino-6-oxoheptanedioic acid
+(Z)-2-methylureidoperacrylic acid
+4-hydroxyphenylpyruvic acid
+N-formyl-L-glutamic acid
+S-inosyl-L-homocysteine
+2-amino-5-formylamino-6-(1-D-ribosylamino)pyrimidin-4(3H)-one 5'-phosphate
+4-Hydroxyisophthalic acid
+carglumic acid
+beta-D-fructofuranosyl alpha-D-mannopyranoside
+isopenicillin N
+2-phospho-D-glyceric acid
+4-amino-4-deoxychorismic acid
+3alpha(S)-strictosidine
+chorismic acid
+2-(3,4-dihydroxybenzoyloxy)-4,6-dihydroxybenzoic acid
+3-O-feruloyl-D-quinic acid
+N(6)-(1,2-dicarboxyethyl)-AMP
+N-[(R)-pantothenoyl]-L-cysteine
+thebaine
+vomilenine
+3'-Dehydro-beta-delta-galactosyl-beta-delta-glucopyranoside
+(S)-3-hydroxydecanoyl-CoA
+L-dehydroascorbic acid
+S-sulfanylglutathione
+5-(3,4-diacetoxybut-1-ynyl)-2,2'-bithiophene
+gamma-L-Glutamyl-S-(hercyn-2-yl)-L-cysteine S-oxide
+L-serine O-sulfate
+N(alpha)-gamma-L-glutamylhistamine
+S-(4-Methylthiobutylthiohydroximoyl)-L-cysteine
+L-gamma-glutamyl-L-cysteinyl-beta-alanine
+beta-D-fructofuranose 1,6-bisphosphate
+Glutathionylaminopropylcadaverine
+L-glutamine
+cis-1,6-dihydroxy-4-methylcyclohexa-2,4-dienecarboxylic acid
+S-(hydroxymethyl)glutathione
+guanine
+glycerol 1-phosphate
+methyl beta-D-galactoside
+(4R,12bS)-9-methoxy-3-methyl-1,2,4,6,7a,13-hexahydro-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one
+CDP-N-methylethanolamine
+uridine-5'-aldehyde
+D-alanyl-D-serine
+UDP
+gamma-glutamyl-beta-cyanoalanine
+dCDP
+S-(1,2-Dichlorovinyl)glutathione
+2'-deoxyadenosine
+2-deoxy-scyllo-inosose
+cis-aconitic acid
+tabtoxinine-delta-lactam
+1-deoxy-D-threo-hexo-2,5-diulose 6-phosphate
+nocardicin G
+10-formyldihydrofolic acid
+toluene-4-sulfonic acid
+2-hydroxy-3-oxopropanoic acid
+Ac-Asp-Glu
+all-cis-icosa-8,11,14-trienoic acid
+1D-myo-inositol 2-acetamido-2-deoxy-alpha-D-glucopyranoside

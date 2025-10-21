@@ -1,0 +1,111 @@
+??-D-Mannose 1-phosphate	
+(??)10(11)-EpDPA	11638767
+(??)11-HETE	5312982
+(??)11(12)-EET	40490664
+(??)12(13)-DiHOME	10236635
+(??)13-HODE	5282947
+(??)18-HEPE	16061132
+(??)19(20)-DiHDPA	
+(??)9-HpODE	6439847
+(??)9(10)-DiHOME	
+(??)9(10)-EpOME	
+(2R)-2,3-Dihydroxypropanoic acid	439194
+11-keto Testosterone (CRM)	4288904
+11-keto Testosterone (CRM)	5282365
+11(E)-Eicosenoic Acid	
+11(Z),14(Z)-Eicosadienoic Acid	6439848
+11(Z),14(Z)-Eicosadienoic Acid	5282805
+12-epi Leukotriene B4	5283130
+12-epi Leukotriene B4	169
+12-epi Leukotriene B4	9997164
+13,14-dihydro-15-keto Prostaglandin A2	5283042
+13(S)-HOTrE	16061072
+15(S)-HpETE	5280893
+17-AAG	6505803
+2-(2-chlorophenyl)-1-cyclohexyl-6-oxopiperidine-3-carboxylic acid	2803155
+2-deoxyglucose-6-phosphate	108108
+2,3-dinor Prostaglandin E1	16061101
+20-hydroxy Leukotriene B4	5280745
+3-Oxo-7alpha,12alpha-hydroxy-5beta-cholanoic acid	5283956
+3,8,9-trihydroxy-10-propyl-3,4,5,8,9,10-hexahydro-2H-oxecin-2-one	75110872
+4-(4-nitrophenylazo)aniline	12896
+4-(octyloxy)benzoic acid	17231
+4-Nitrophenyl 2-acetamido-2-deoxy-??-D-glucopyranoside	
+4-Oxoproline	107541
+4-Oxoproline	413589
+5 methyl THF	
+5'-Deoxy-5'-(Methylthio)Adenosine	439176
+7-Hydroxy-4-chromone	5409279
+Ala-Leu	96801
+Citric acid	311
+Cmp_257	
+Corchorifatty acid F	
+Cyclic adenosine diphosphate-ribose	
+D-myo-Inositol 1,4-bisphosphate	439444
+D-(-)-Quinic acid	6508
+D-Ribulose 5-phosphate	439184
+DGMG (18:2)	
+Dimetghyl 4-Hydroxyisophthalate	80087
+Dl-3-Hydroxy-kynurenine	
+Docosatrienoic Acid	5312557
+FAHFA (16:0/18:2)	
+FAHFA (18:1/20:3)	
+Feruloyl Putrescine	
+Fumaric acid	444972
+Gamma-Glu-Leu	151023
+Gly-Tyr-Ala	194988
+JWH 250 N-pentanoic acid metabolite	86691092
+L-Cysteine-glutathione gisulfide	
+Lysopc 16:1	
+Lysopc 17:0	
+Lysope 16:0	
+LysoPE 18:0	
+Lysope 18:1	
+LysoPE 18:2	
+Lysops 22:5	
+Lysops 22:6	
+Malonic acid	867
+methadone-d9	101395619
+Methandrostenolone	6300
+N-Carbamyl-L-glutamicacid	137225
+N'-[4-(trifluoromethyl)benzoyl]-6-quinoxalinecarbohydrazide	
+N'1-[1-(2-hydroxyphenyl)ethylidene]-3-methoxybenzene-1-carbohydrazide	2800938
+N1-{3-[2-(2-pyridyl)ethyl]phenyl}-4-chlorobenzene-1-sulfonamide	2807131
+N6-Succinyl Adenosine	165243
+o-Veratraldehyde	66581
+OxPS (18:0-18:1+3O)	
+Palmitic Acid	985
+PC (16:0/16:0)	
+PC (16:1e/16:0)	
+PC (14:0/16:0)	
+PC (5:0/13:1)	
+PC (16:0/22:6)	
+PC (16:1/20:5)	
+PC (17:1/18:1)	
+PC (16:1/16:1)	
+PC (14:0/15:0)	
+PE (18:1e/22:5)	
+PE (14:0/22:6)	
+PE (18:1e/20:4)	
+PE (16:0/18:1)	
+PE (18:1e/22:6)	
+PE (18:1/18:1)	
+PE (18:0/18:1)	
+PE (18:1/22:5)	
+PE (18:1/22:6)	
+PE (16:2e/20:4)	
+PE (16:1e/20:5)	
+PE (18:0/20:3)	
+PE (14:0/16:1)	
+Phe-Phe	6993090
+Prostaglandin A3	5283112
+PS (18:0/18:1)	
+SM (d14:1/18:0)	
+SM (d14:1/22:0)	
+SM (d14:2/22:0)	
+tert-butyl 4-{2-[(4-chlorobenzoyl)amino]ethyl}piperazine-1-carboxylate	
+Thr-Leu	7021828
+trans-10-Heptadecenoic Acid	5312434
+UDP-N-acetyl-alpha-D-glucosamine	445675
+UDP-N-acetyl-alpha-D-glucosamine	16667373
+

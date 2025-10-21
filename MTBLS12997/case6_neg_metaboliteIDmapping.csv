@@ -1,0 +1,410 @@
+"Query","CAS","DTXSID","DTXCID","SID","CID","KEGG","ChEBI","HMDB","Drugbank"
+"(19r)-9-acetyl-19-hydroxy-10,14-dimethyl-20-oxopentacyclo[11.8.0.0<2,10>.0<4,9 >.0<14,19>]henicos-17-yl acetate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(2-aminoethoxy)[2-[docosa-4.7.10.13.16.19-hexaenoyloxy]-3-[hexadec-1-en-1-yloxy]propoxy]phosphinic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(2-oxo-2,3-dihydro-1h-indol-3-yl)acetic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(2e,6e,10z)-12-hydroxy-10-(hydroxymethyl)-6-methyl-2-(4-methylpent-3-enyl)dodeca-2,6,10-trienoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(2r)-8-ethyl-7-hydroxy-5-methoxy-2-methyl-2,3-dihydrochromen-4-one",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(2s,3r,4as,12br)-2,3,4a,8-tetrahydroxy-12b-(5-hydroxy-6-methyloxan-2-yl)oxy-3-methyl-2,4-dihydrobenzo[a]anthracene-1,7,12-trione",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(2s,3r,5r,10r,13r,14s,17s)-2,3,14-trihydroxy-10,13-dimethyl-17-[(2r,3r,5r)-2,3,6-trihydroxy-5,6-dimethylheptan-2-yl]-2,3,4,5,9,11,12,15,16,17-decahydro-1h-cyclopenta[a]phenanthren-6-one",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(2s,3s,4s,5r,6r)-6-[[(2s,3r,4r,6ar,6bs,8as,12as,14br)-4-carboxy-8a-[(2s,3r,4s,5s)-3-[(2s,3r,4s,5r,6s)-3,4-dihydroxy-6-methyl-5-[(2s,3r,4s,5r)-3,4,5-trihydroxyoxan-2-yl]oxyoxan-2-yl]oxy-4,5-dihydroxyoxan-2-yl]oxycarbonyl-2-hydroxy-4,6a,6b,11,11,14b-hexamethyl-1,2,3,4a,5,6,7,8,9,10,12,12a,14,14a-tetradecahydropicen-3-yl]oxy]-3,4,5-trihydroxyoxane-2-carboxylic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(4Z,7Z,10Z,13Z,16Z,19Z)-4,7,10,13,1 6,19-Docosahexaenoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(4as,6as,6br,8r,9r,10r,11r,12ar,14bs)-8,10,11-trihydroxy-9-(hydroxymethyl)-2,2,6a,6b,9,12a-hexamethyl-1,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(9a-hydroxy-3,8a-dimethyl-5-methylidene-2-oxo-4,4a,6,7,8,9-hexahydrobenzo[f][1]benzofuran-8-yl) acetate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(S)-2-Hydroxyglutarate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(desmethyl)hydroxycerivastatin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(n-(-2-acetamido))-2-aminoethanesulfonic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"(phenoxymethyl)penicilloic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+".alpha.-hederin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+".alpha.-keto-.gamma.-(methylthio)butyric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+".alpha.-muricholic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+".beta.-muricholic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+".beta.-nicotinamide adenine dinucleotide(NAD)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1,2-dioleoyl-sn-glycero-3-phospho-l-serine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-(10z-heptadecenoyl)-sn-glycero-3-phospho-(1'-rac-glycerol)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-Deoxy-D-xylulose 5-phosphate",NA,NA,NA,"8143537",NA,"C11437","16493","HMDB0001213","DB02496"
+"1-Oleoyl-L-.alpha.-lysophosphatidic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-Palmitoyl-2-oleoyl-phosphatidylglycerol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-o-(9z-octadecenyl)-sn-glycero-2,3-cyclic-phosphate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-o-octyl-2-o-(n-methylcarbamoyl)-sn-glyceryl-3-phosphorylcholine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-oleoyl-2-hydroxy-sn-glycero-3-phospho-(1'-rac-glycerol)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-palmitoyl-2-hydroxy-sn-glycero-3-phospho-(1'-rac-glycerol)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-palmitoyl-2-lauroyl-sn-glycero-3-phosphorylcholine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-palmitoyl-2-linoleoyl-sn-glycero-3-phospho-(1'-rac-glycerol)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-stearoyl-2-arachidonoyl-sn-glycero-3-phosphoserine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-stearoyl-2-docosahexaenoyl-sn-glycero-3-phospho-(1'-sn-glycerol)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-stearoyl-2-hydroxy-sn-glycero-3-phosphoethanolamine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1-stearoyl-2-linoleoyl-sn-glycero-3-phosphoethanolamine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1.alpha.-methyl-5.alpha.-androstan-3.alpha.,17.beta.-diol glucuronide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"11,14,17-eicosatrienoic acid, (z,z,z)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"11-dehydrothromboxane b2",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"11-ketofusidic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"13-OxoODE","54739-30-9",NA,NA,"160709365",NA,"C14765","68947","HMDB0004668",NA
+"15-F2t-IsoP",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"15-cyclohexylpentanorprostaglandin f2.alpha",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"15-hydroxy-5z,8z,11z,13e,17z-eicosapentaenoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"16-hydroxyhexadecanoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"17-phenyltrinor-13,14-dihydroprostaglandin a2",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"18.beta.-glycyrrhetinic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"19,20-dihydroxy-4z,7z,10z,13z,16z-docosapentaenoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"1h-indole-3-propanoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2'-chloro-2-hydroxy-5-methylbenzophenone",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2,2-dimethylglutaric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2,3-Dihydroxy-3-methylbutyric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2,3-dinorthromboxane b1",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2,5,7,8-tetramethyl-2-(.beta.-carboxyethyl)-6-hydroxychroman",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2,6-di-tert-butylphenol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2,8-quinolinediol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-(n-morpholino)ethanesulfonic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-amino-3-[hydroxy-[2-hydroxy-3-[octadec-9-enoyl]oxypropoxy]phosphoryl]oxypropanoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-arachidonoyl-1-palmitoyl-sn-glycero-3-phosphoethanolamine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-heptyl-4-hydroxyquinoline n-oxide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-hydroxy-3-methylbutyric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-keto-3-deoxyoctonic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-keto-d-gluconic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-linoleoyl-1-palmitoyl-sn-glycero-3-phosphoethanolamine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-methyl-3-hydroxybutyric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-oleoyl-1-palmitoyl-sn-glycero-3-phosphoserine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-oxoadipic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"2-propylglutaric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3'-hydroxyrepaglinide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3,4-dihydroxyhydrocinnamic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3,5-dichlorosalicylic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3,5-dihydroxydecanoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3- quinolinecarboxylic acid, 1,4,5,6,7,8-hexahydro-4-(3-hydroxyphenyl)-7-(2- methoxyphenyl)-2-methyl-5-oxo-, 2-methoxyethyl ester",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-(3-Hydroxyphenyl)propanoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-(5-phenylthiophen-2-yl)prop-2-ynyl acetate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-(aminomethyl)-7-fluoroquinolin-2-ol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-(cyclohexylamino)-2-hydroxy-1-propanesulfonic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-(galactosyl(1-2) glucuronyl)-22-ddmp soyasapogenol b",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-Hydroxycapric acid",NA,NA,NA,"17425197",NA,NA,"37371","HMDB0002203",NA
+"3-Indolepropionic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-Methoxy-4-Hydroxyphenylglycol Sulfate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-Phosphoserine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-[(4-chlorobenzoyl)amino]propanoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-aminosalicylic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-dehydrocholic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-dehydroquinic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-hydroxy-4-methoxycinnamic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-hydroxyanthranilic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-hydroxyisovaleric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-hydroxykynurenine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-hydroxyoctanoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-hydroxyphenylacetic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-hydroxystanozolol glucuronide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-ketofusidic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3-methoxylimaprost",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3.alpha.,6.alpha.-mannotriose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3.alpha.,7.alpha.-dihydroxy-12-oxocholanoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3.alpha.-hydroxy-7-oxo-5.beta.-cholanic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3.beta.-hydroxymevastatin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"3b-Hydroxy-5-cholenoic acid","5255-17-4",NA,NA,"329736779",NA,NA,"89234","HMDB0000308",NA
+"4-(2-hydroxyethyl)piperazine-1-(2-hydroxypropanesulfonic acid)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"4-hydroxy-l-glutamic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"4-hydroxybenzaldehyde",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"4-hydroxyquinoline",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"5(s),14(r)-lipoxin b4",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"5-Hydroxyhexanoic acid","44843-89-2",NA,NA,"85735196",NA,NA,"131434","HMDB0000525",NA
+"5-Methoxyindoleacetate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"5-heptenoic acid, 7-[(1r,2r,3s,5s)-2-[(1e,3r)-3-(2,3-dihydro-1h-inden-2-yl)-3-hydroxy-1-propen-1-yl]-3-fluoro-5-hydroxycyclopentyl]-, (5z)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"5-heptenoic acid, 7-[(1r,2r,3s,5s)-2-[(1e,3s)-3-(2,3-dihydro-1h-inden-2-yl)-3-hydroxy-1-propen-1-yl]-3-fluoro-5-hydroxycyclopentyl]-, (5z)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"5-iodo-2'-deoxyuridine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"5.alpha.-androstan-3.alpha.,17.beta.-diol-o-3-.beta.-glucuronic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"5alpha-Androstane-3,17-dione",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"7(s),17(s)-dihydroxy-8(e),10(z),13(z),15(e),19(z)-docosapentaenoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"8-desoxygartanin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"8-gingerol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"9(S)-HODE",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"9-(2,3-dihydroxypropoxy)-9-oxononanoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"9R,10S-EpOME",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"9s,11r,15s-trihydroxy-20a,20b-dihomo-5z,13e-prostadienoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Acamprosate","77337-76-9","DTXSID3044259","DTXCID1024259","315680238","71158",NA,"51041","HMDB0014797","DB00659"
+"Acetoxystachybotrydial acetate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Adenosine 2'-monophosphate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Adenylyl(3'-5')cytidine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Adrenic Acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Adynerin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Alpha-ketoisovaleric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Amastatin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Androstendione",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Apigenin 7-glucuronide",NA,NA,NA,NA,"5319484",NA,NA,"HMDB0240480",NA
+"Arachidic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Arachidonic Acid (peroxide free)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Araloside a",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Ascorbyl stearate","10605-09-1",NA,NA,NA,"54676866",NA,NA,"HMDB0038242",NA
+"Asn-Leu",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Asn-Pro",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Aspartic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Atorvastatin","134523-00-5","DTXSID8029868","DTXCID509868",NA,NA,"C06834","39548","HMDB0005006","DB01076"
+"Azelaic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Batimastat","130370-60-4","DTXSID20156497","DTXCID2078988","315717020","5362422",NA,NA,NA,NA
+"Benzenesulfonic acid","98-11-3","DTXSID9024568","DTXCID404568","135668303","7371",NA,"64455",NA,NA
+"Benzoic acid, 3-[[(3-carboxycyclohexyl)amino]carbonyl]-4-[3-[4-(4-phenoxybutoxy)phenyl]propoxy]",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Berberine","2086-83-1","DTXSID9043857","DTXCID7023857","4019","2353","C00757","16118","HMDB0003409","DB04115"
+"Beta-hydroxybutyrate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Biphenylindanone a",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Blood group b trisaccharide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Borrelidin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Butanoic acid","107-92-6","DTXSID8021515","DTXCID401515","8145230","264","C00246","30772","HMDB0000039","DB03568"
+"Carbenoxolone","5697-56-3","DTXSID4022733","DTXCID702733","315673404","636403",NA,NA,NA,NA
+"Casticin","479-91-4","DTXSID80197326","DTXCID90119817","315757671","5315263",NA,"69355","HMDB0030660",NA
+"Cellobiose","528-50-7","DTXSID3045984","DTXCID20809592","8144698","20056755","C00185","17057","HMDB0000055",NA
+"Chenodeoxycholate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Cholesteryl sulfate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Cholic acid","81-25-4","DTXSID6040660","DTXCID4020660","3963","221493","C00695","16359","HMDB0000619","DB02659"
+"Cinchonine","118-10-5","DTXSID6045082","DTXCID4025082","8759","2724372","C06528","27509",NA,NA
+"Cinnamoylglycine","16534-24-0",NA,NA,"85333398",NA,NA,"133605","HMDB0011621",NA
+"Cis,cis-muconic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Cis-4,7,10,13,16,19-docosahexaenoic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Citrate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Corticosterone","50-22-6","DTXSID6022474","DTXCID702474","315673186","5753","C02140","16827","HMDB0001547","DB04652"
+"Costunolide","553-21-9",NA,NA,"87350408",NA,"C09382","3900","HMDB0036688",NA
+"Curcumin","458-37-7","DTXSID8031077","DTXCID901421","315676785","969516","C10443","3962","HMDB0002269","DB11672"
+"Cyclic adenosine diphosphate ribose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Cytidine-5'-monophospho-n-acetylneuraminic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-(+)-mannose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-Maltose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-Mannitol 1-phosphate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-Mannose","7296-15-3","DTXSID5040463","DTXCID3020463","8144296","18950","C00936","28729","HMDB0000169",NA
+"D-arabitol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-fructose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-galacturonic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-glucose 6-phosphate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-lyxose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-mannitol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-psicose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-ribose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-ribulose 5-phosphate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"D-turanose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"DL-tyrosine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Daidzein 4'-sulfate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Decahydrogambogic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Deoxycholic acid","83-44-3","DTXSID0042662","DTXCID8022662","7102","222528","C04483","28834","HMDB0000626","DB03619"
+"Deoxyguanosine","961-07-9",NA,NA,"8143666",NA,"C00330","17172","HMDB0000085",NA
+"Deoxyinosine","890-38-0",NA,NA,"8145150",NA,"C05512","28997","HMDB0000071","DB02380"
+"Deoxynivalenol 3-glucuronide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Desmethylverapamil",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Dhas#18",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Dicoumaroyl spermidine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Dihydrojasmonic acid","98674-52-3",NA,NA,NA,"107126",NA,NA,"HMDB0033601",NA
+"Dl-homocysteine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Dl-lactate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Dodecanedioic acid","693-23-2","DTXSID3027297","DTXCID607297","5648","12736","C02678","4676","HMDB0000623",NA
+"Echinocystic acid-3-o-glucoside",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eplerenone hydroxy acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Epoxy (4,5alpha)-4,5-dihydrosantonin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Equol","531-95-3","DTXSID0022309","DTXCID402309","315673079","91469","C14131","34741","HMDB0002209","DB11674"
+"Fa 18:2+4o",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Fahfa 36:3",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Fahfa 36:4",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Fahfa 38:3",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Fahfa 38:4",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Fahfa 38:5",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Ferulic acid methyl ester",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Fructose 1-phosphate","15978-08-2",NA,NA,"8143888",NA,"C01094","18105","HMDB0001076",NA
+"Fumagillin","23110-15-8","DTXSID7040736","DTXCID5020736","315678330","6917655","C09668","48635",NA,NA
+"Gamma-Glutamylcysteine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Ganoderic acid f",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Garcinol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Gentiobiose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Gentiopicroside",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Gentisic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Gibberellin a53",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Ginsenoside rf",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Ginsenoside rg6",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Ginsenosidero",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Glutamic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Glutaric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Gly-Leu",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Glyceric acid","473-81-4",NA,NA,"14717807",NA,"C00258","33508","HMDB0000139",NA
+"Guanidoacetic acid","352-97-6",NA,NA,"8143426",NA,"C00581","16344","HMDB0000128","DB02751"
+"Guanosine 3',5'-cyclic monophosphate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Hesperetin","520-33-2","DTXSID4022319","DTXCID702319","4847","72281","C01709","28230","HMDB0005782","DB01094"
+"Hexadecanedioic acid","505-54-4","DTXSID2060129","DTXCID9040847","164174604","10459","C19615","73722","HMDB0000672",NA
+"Hexsose-deoxyhexose + hexsose-deoxyhexose + c20h32",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Hippuric acid","495-69-2","DTXSID9046073","DTXCID7026073","8145183","464","C01586","18089","HMDB0000714",NA
+"His-Lys",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Humulone",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Hydroferulic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Hydroquinidine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Hydroxyisocaproic acid","13748-90-8",NA,NA,"99313702",NA,NA,"44510","HMDB0000746",NA
+"Hydroxyphenyllactic acid","306-23-0",NA,NA,"8144160",NA,"C03672","17385","HMDB0000755",NA
+"Ile-thr",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Indole-3-butyric acid","133-32-4","DTXSID8032623","DTXCID6012623","315677008","8617","C11284","33070","HMDB0002096","DB02740"
+"Indole-3-carboxaldehyde",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Indolelactic acid","1821-52-9",NA,NA,"5133",NA,"C02043","17282","HMDB0000671","DB07060"
+"Indoxyl sulfate","487-94-5",NA,NA,"135668207",NA,NA,"43355","HMDB0000682","DB07992"
+"Inosine","58-63-9","DTXSID2045993","DTXCID0025993","3588","6021","C00294","17596","HMDB0000195","DB04335"
+"Isatin","91-56-5","DTXSID3038694","DTXCID1018694","13311","7054","C11129","27539","HMDB0061933","DB02095"
+"Isobutyrylglycine","15926-18-8","DTXSID10445943","DTXCID10396764","315976255","10855600",NA,NA,"HMDB0000730",NA
+"Isodeoxycholic acid","566-17-6",NA,NA,"223446233",NA,"C17661","81256","HMDB0002536",NA
+"Isovalerylglycine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Itaconic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kendomycin","59785-91-0","DTXSID40420223","DTXCID40371069","315950570","5472093",NA,NA,NA,NA
+"Kukoamine a",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kynurenic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"L-Arabinono-1,4-lactone",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"L-Ascorbic acid","299-36-5","DTXSID5020106","DTXCID90106","24712280","54670067","C00072","38290","HMDB0000044","DB00126"
+"L-Fucose","2438-80-4",NA,NA,"4264",NA,"C01019","18287","HMDB0000174",NA
+"L-Iditol","488-45-9",NA,NA,"8144540",NA,"C01507","18202","HMDB0011632",NA
+"L-Proline","147-85-3","DTXSID5044021","DTXCID3024021","8144250","145742","C00148","17203","HMDB0000162","DB00172"
+"L-Sorbose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"L-Tryptophan",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"L-alaninamide, n-[2-[2-(hydroxyamino)-2-oxoethyl]-4-methyl-1-oxopentyl]-3-methyl-l-valyl-n-(2-aminoethyl)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"L-citrulline",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"L-dihydroorotate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"L-gulono-1,4-lactone",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"L-homocysteic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"L-leucine, n-acetyl",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Lactitol","585-86-4","DTXSID9044247","DTXCID7024247","315680232","157355",NA,"75323","HMDB0040937","DB12942"
+"Leonurine","24697-74-3","DTXSID70179434","DTXCID00101925","223445825","161464","C16985","80843",NA,NA
+"Leu-Arg",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Leu-Ile",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Leu-Leu",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Leukotriene e4",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Limaprost",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Linoleic acid","60-33-3","DTXSID2025505","DTXCID505505","8145523","5280450","C01595","17351","HMDB0000673",NA
+"Lithocholic acid","434-13-9","DTXSID6020779","DTXCID80779","8145633","9903","C03990","16325","HMDB0000761",NA
+"Lithosprmoside",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Lobaric acid","522-53-2","DTXSID30200238","DTXCID30122729","315760576","73157",NA,NA,NA,NA
+"Lovastatin hydroxy acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Loxistatin acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Ltc4-[d5",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Magnolol","528-43-8","DTXSID0044076","DTXCID8024076","12834","72300","C10651","6643",NA,NA
+"Malate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Maltotetraose","34612-38-9",NA,NA,"121269856",NA,"C02052","28460","HMDB0001296",NA
+"Maltotriose","1109-28-0","DTXSID6048963","DTXCID00809616","4954","92146","C01835","27931","HMDB0001262",NA
+"Mangostine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Mclw",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Medicagenic acid base + o-hex",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Mestranol","72-33-3","DTXSID0020814","DTXCID20814","56352889","6291","C07618","6784","HMDB0015446","DB01357"
+"Met-Gly",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Methanone, (6-hydroxy-1-pentyl-1h-indol-3-yl)-1-naphthalenyl",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Methopterine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Methyl hexadecanoate","112-39-0","DTXSID4029149","DTXCID909149","96023481","8181","C16995","69187","HMDB0061859",NA
+"Methylmalonic acid","516-05-2","DTXSID00199549","DTXCID10122040","8145370","487","C02170","30860","HMDB0000202","DB04183"
+"Methylprednisolone succinate","2375-03-3","DTXSID2023303","DTXCID103303","332875392","23680530",NA,"6890",NA,NA
+"Mgmg 18:2",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Mitragynine","4098-40-2",NA,NA,"223440350",NA,"C09226","6956","HMDB0041933",NA
+"Muramic acid","1114-41-6",NA,NA,"46530762",NA,NA,"47970","HMDB0003254",NA
+"Myristic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-(2-phosphate-1r-methylethyl)-5z,8z,11z,14z-eicosatetraenamide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-Acetyl-D-Glucosamine 6-Phosphate",NA,NA,NA,"8145789",NA,"C00357","15784","HMDB0001062","DB03951"
+"N-acetyl-d-galactosaminitol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-acetyl-d-mannosamine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-acetyl-l-glutamate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-acetylcysteinamide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-acetylhistidine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-acetylmuramic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-acetylneuraminic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-acetylserine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-formylmethionine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-fructosyl pyroglutamate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-nitroso-n-methyl-3-aminopropionic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N-octyl sulfate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"N.alpha.-benzoyl-asn-gly-thr-amide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Naringenin","480-41-1","DTXSID1022392","DTXCID302392","315673129","439246","C00509","17846","HMDB0002670","DB03467"
+"Nocardamine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Norfloxacin","70458-96-7","DTXSID7037680","DTXCID5017680","85306349","4539","C06687","100246","HMDB0015192","DB01059"
+"Oleic acid","112-80-1","DTXSID1025809","DTXCID705809","8144974","445639","C00712","16196","HMDB0000207",NA
+"Ononetin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Orotidine","314-50-1",NA,NA,"170474153",NA,NA,"25722","HMDB0000788",NA
+"Ostruthin",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Oxypurinol","2465-59-0","DTXSID4035209","DTXCID2015209","315677438","4644","C07599","28315","HMDB0000786","DB05262"
+"P-coumaric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Palmitic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pantothenate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pc(16:0e/5,6-eet)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pc(16:1e/17-hdohe)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pc(16:1e/9-hode)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pc(18:0e/8-hete)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pc(18:1e/8-hepe)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe 32:1",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe 39:6",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe(15:1e/12-hete)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe(16:0/19,20-epdpe)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe(16:0/8-hepe)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe(16:0e/10-hdohe)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe(16:1e/14,15-epete)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe(16:1e/15-hete)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe(16:1e/7-hdohe)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pe(18:0/8-hete)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pentadecanoic acid","1002-84-2","DTXSID2021652","DTXCID601652","26697236","13849","C16537","42504","HMDB0000826",NA
+"Pg 36:5",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pg 40:8",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pg 42:10",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pg(16:0/10-hdohe)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Phe-glu",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Phe-met-arg-phe-amide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Phenaceturic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Phenol","108-95-2","DTXSID5021124","DTXCID501124","3446","996","C00146","15882","HMDB0000228","DB03255"
+"Phosphatidylcholine lyso alkyl 16:0",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pi 34:2",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pi 36:4",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pi 38:4",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pi 39:4",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pi(18:1/17-hdohe)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pi(18:1/8,9-epete)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pimelic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Polygalic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Poricoic acid a",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Porphobilinogen","487-90-1","DTXSID4060070","DTXCID3040641","4184","1021","C00931","17381","HMDB0000245","DB02272"
+"Pravastatin","81093-37-0","DTXSID6023498","DTXCID003498","4962","54687","C01844","63618","HMDB0005022","DB00175"
+"Pregnenolone sulfate","1247-64-9",NA,NA,"11533687","105074","C18044","35420","HMDB0000774",NA
+"Pristimerin","1258-84-0","DTXSID5044027","DTXCID3024027","10826","159516","C08633","8416",NA,NA
+"Probucol","23288-49-5","DTXSID2045440","DTXCID0025440","315681225","4912","C07373","8427","HMDB0015537","DB01599"
+"Progesterone","57-83-0","DTXSID3022370","DTXCID902370","315673113","5994","C00410","17026","HMDB0001830","DB00396"
+"Propanoic acid, 2-[[4-[2-[[(cyclohexylamino)carbonyl](4-cyclohexylbutyl)amino]ethyl]phenyl]thio]-2-methyl",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Propionic acid","79-09-4","DTXSID8025961","DTXCID505961","315675321","1032","C00163","30768","HMDB0000237","DB03766"
+"Prostaglandin e1",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Prostaglandin f1.alpha",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Psoromic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pyridoxal (Vitamin B6)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Pyruvaldehyde",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Quercetin-3-o-vicianoside",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Raltitrexed","112887-68-0","DTXSID0046482","DTXCID8026482","315681981","104758","C11372","5847","HMDB0014438","DB00293"
+"Rauwolscine","131-03-3","DTXSID2045608","DTXCID0025608","49658793","643606",NA,"48562",NA,NA
+"Ribitol","488-81-3",NA,NA,"8145063",NA,"C00474","15963","HMDB0000508",NA
+"Ricinoleic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Rifabutin","72559-06-9","DTXSID0033960","DTXCID5010773","9444","6323490","C07235","45367","HMDB0014753",NA
+"Rutinose",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Saikosaponin c",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Salicyluric acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Schaftoside",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Sebacic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Sm d34:1",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Soyasapogenol b base + o-hexa-hex-pen, o-c6h7o3(ddmp)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Soyasapogenol b base + o-hexa-pen",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Soyasaponin i",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Soyasaponin ii",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Specnuezhenide",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Sta-4c (tentative)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Stearic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Suberic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Substance p (9-11)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Succinate","56-14-4","DTXSID4036772","DTXCID2016772","8145273","160419",NA,"30031",NA,NA
+"Swertiamarin","17388-39-5","DTXSID50169676","DTXCID5092167","11988","442435","C09800","9370",NA,NA
+"Taurochenodeoxycholate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Taurocholate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Tauroursodeoxycholic acid","14605-22-2",NA,NA,"223445758",NA,"C16868","80774","HMDB0000874",NA
+"Tetradecanedioic acid","821-38-5","DTXSID5061166","DTXCID5048265","315689282","13185",NA,"76308","HMDB0000872",NA
+"Tetrahydrocorticosterone","68-42-8",NA,NA,"223441206",NA,"C05476","9481","HMDB0000268",NA
+"Traumatic Acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Trehalose","99-20-7","DTXSID3048102","DTXCID1028073","315683343","7427","C01083","16551","HMDB0000975","DB12310"
+"Tubuloside a",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Tyr-Pro",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Udp-n-acetylglucosamine",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Uric acid","69-93-2","DTXSID3042508","DTXCID1022508","315679729","1175","C00366","17775","HMDB0000289","DB08844"
+"Uridine","58-96-8",NA,NA,"8144667",NA,"C00299","16704","HMDB0000296","DB02745"
+"Ursocholanic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Urushiol ii",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Val-Glu",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Val-Ile",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Valerenic acid","3569-10-6","DTXSID8034089","DTXCID6014089","160644704","6440940","C09743","9921","HMDB0030016",NA
+"Wogonin","632-85-9","DTXSID70212557","DTXCID00135048","111978161","5281703","C10197","10043",NA,NA
+"Zinniol","17811-28-8","DTXSID10170425","DTXCID4092916","13023","87317","C10840","10117",NA,NA
+"[3-hydroxy-1-(4-methoxy-7-oxofuro[3,2-g]chromen-9-yl)oxy-3-methylbutan-2-yl] (e)-2-methylbut-2-enoate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"[4-[4,5-dihydroxy-6-methyl-3-(3,4,5-trihydroxyoxan-2-yl)oxyoxan-2-yl]oxy-6-[2-(3,4-dihydroxyphenyl)ethoxy]-5-hydroxy-2-(hydroxymethyl)oxan-3-yl] (e)-3-(3,4-dihydroxyphenyl)prop-2-enoate",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"[6]-gingerol",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"all cis-(6,9,12)-Linolenic acid",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"alpha-Tocopherol (Vitamin E)",NA,NA,NA,NA,NA,NA,NA,NA,NA
+"sn-Glycerol 3-phosphoethanolamine",NA,NA,NA,NA,NA,NA,NA,NA,NA

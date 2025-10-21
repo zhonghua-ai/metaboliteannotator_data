@@ -1,0 +1,85 @@
+PharmaGSID_47333	9951932
+Phe Thr	
+Phe-Val	7359122
+PHENOL RED	4766
+Phenylalanyl-Aspartate	6992643
+Phenylalanyl-Serine	193508
+phenylalanylglutamine	11779156
+Phosphocreatine	9548602
+Phosphonous acid	3014827
+Phytomonic Acid	10417
+PI(16:0/20:4)	71296227
+Picealactone B	
+pressalanine A	
+Pro Ile Asp	
+Pro-Leu	444109
+Prostaglandin H2	445049
+Protomycinolide IV	9975065
+PS(18:0/18:1)	9547087
+PS(19:0/0:0)	52926296
+pterocellin A	9971118
+Pyrenolide C	10262081
+Pyridoxine phosphate	1055
+PyroGlu-Glu	60831813
+PyroGlu-Ile	21405068
+Pyroglutaminylglutamine	
+RF dipeptide	150964
+Riboflavin monophosphate	710
+Ribose-1-arsenate	25201247
+rubescin C	
+Rubratoxin A	56840856
+S-Adenosylhomocysteine	439155
+SCHEMBL12672319	9834693
+SCHEMBL15976038	537109
+SCHEMBL16449212	25245020
+SCHEMBL6376785	78066515
+SCHEMBL812431	151951
+Sebastianine A	10038820
+serylvaline	7020159
+sn-Glycero-3-phospho-1-inositol	45480545
+Spiro[2H-furo[2,3-e]isoindole-2,1'(2'H)-naphthalene]-7(3H)-butanoic acid, 3',4',4'a,5',6,6',7',8,8',8'a-decahydro-4,6',7'-trihydroxy-2',5',5',8'a-tetramethyl-6-oxo-, (2R,2'R,6'S,7'R,8'aS)-	
+spiruchostatin A	11178958
+Sterequinone B	
+strongylophorine-26	11751458
+Stylisterol A	5282351
+Suberic acid	10457
+Succinic acid	1110
+Sulcatin	10329907
+t(6)a	161466
+Taurohyocholate	25244361
+Tenuiphenone D	
+TERPENE-3197-19	23275452
+Tetracosatetraenoic acid (24:4n-6)	52921800
+tetradec-3-enoic acid	234248
+Thorectandroic acid	10108152
+threonylaspartic acid	7016067
+Thujic acid	72620
+Tridecanoylglycine	45357453
+Trifluoroacetic acid	6422
+Trocheliophorol	
+Trp Pro Gly	
+Tryptophyl-Isoleucine	11681245
+Tyr-Phe	7009600
+Tyr-Tyr	70590
+Tyrosyl-Aspartate	19816752
+Tyrosylisoleucine	14282475
+Tyrosylisoleucine	7019110
+UDP	6031
+UDP Xylose	19235
+UDP-glucuronate	17473
+Val Lys Ile	
+Val-Thr	9815826
+Valyl-Tryptophan	168182
+valylmethionine	292427
+valylmethionine	6993039
+Valyltyrosine	7009555
+Verticinone N-oxide	163184364
+Viburnitol	441438
+Viburnitol	101715
+Viburnitol	11321141
+Vismiaguianone E	
+Xanthylic acid	73323
+Yucalexin B16	14191181
+ZINC01031713	2745603
+ZINC299817346	
+

@@ -1,0 +1,47 @@
+(?######)-Tryptophan	
+(10E,12Z)-(9S)-9-Hydroperoxyoctadeca-10,12-dienoic acid	9548877
+(2E)-Decenoyl-ACP	2901
+(R)-3-Hydroxy-tetradecanoic acid	5288266
+1,3,5-Trihydroxybenzene	359
+12-Methyltridecanoic acid	520298
+16-Hydroxy hexadecanoic acid	10466
+1H-Indole-2,3-dione	7054
+2-Amino-3-methylimidazo[4,5-f]quinoline	53462
+2',4',6'-Trihydroxyacetophenone	68073
+24-Epibrassinolide	443055
+3-Carboxy-4-methyl-5-propyl-2-furanpropionic acid	123979
+3-Hydroxycapric acid	26612
+5,6-DHET	5283142
+5a-Tetrahydrocorticosterone	101790
+9-Decenoic acid	61743
+9,10-epoxyoctadecanoic acid	15868
+Androsterone sulfate	159663
+beta-Glycyrrhetinic acid	73398
+Bovinic acid	5280644
+But-2-enoic acid	19499
+Calcidiol	5283731
+Citric acid	311
+Creatinine	588
+D-Glutamine	145815
+D-Xylitol	6912
+Diethyl phthalic acid	6781
+Docosapentaenoic acid (22n-3)	5497182
+Eicosadienoic acid	6439848
+Ethyl oleate	5363269
+Galactinol	11727586
+Glycolic acid	757
+Hexylresorcinol	3610
+L-Erythrulose	5460032
+Malonic acid	867
+Methylglutaric acid	12284
+myo-Inositol	892
+Nicotinic acid	938
+Oleoyl glycine	6436908
+Phosphocreatine	9548602
+Prostaglandin B1	5280388
+Prostaglandin D2	448457
+Prostaglandin J2	5280884
+Racemethionine	876
+Sinapyl alcohol	5280507
+xi-2,3-Dihydro-2-oxo-1H-indole-3-acetic acid	3080590
+

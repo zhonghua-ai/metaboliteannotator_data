@@ -1,0 +1,233 @@
+D-(+)-Malic acid
+(??)11-HETE
+Prostaglandin E2
+(??)11(12)-EET
+Salicylic acid
+Sucrose
+PC (16:0/16:0)
+Docosahexanoic acid
+LPC 16:0
+Trichloroacetic acid
+methadone-d9
+(??)9(10)-EpOME
+Cyclohexaneacetic acid
+Azelaic acid
+Dichloroacetic acid
+Oleic Acid
+D-(-)-Quinic acid
+Corchorifatty acid F
+LPE 16:0
+LPC 18:1
+D-(-)-Fructose
+LPC 18:2
+Linoleic Acid
+(??)9-HpODE
+LPC 18:0
+Oxidized glutathione
+4-Oxoproline
+PE (18:1e/22:6)
+PC (16:1e/16:0)
+PE (18:1/18:1)
+PE (18:0/18:1)
+Glutathione (oxidized)
+LPC 16:1
+Thr-Leu
+SM (d14:1/18:0)
+Traumatic acid
+Ethylmalonate
+PC (14:0/16:0)
+isoleucine
+13-Hpotre(R)
+PE (18:1e/22:5)
+(??)10(11)-EpDPA
+Neopterin
+LPC 20:4
+Dodecanedioic acid
+D-Ribulose 5-phosphate
+(??)13-HODE
+(2R)-2,3-Dihydroxypropanoic acid
+Taurocholic acid
+PE (18:1e/20:4)
+2-Isopropylmalic acid
+Prostaglandin A3
+JWH 250 N-pentanoic acid metabolite
+2,3-dinor Prostaglandin E1
+11(E)-Eicosenoic Acid
+(??)9(10)-DiHOME
+Lysopc 17:0
+Deoxycholic Acid
+D-Phenylalanine
+Lysope 16:0
+16-Hydroxyhexadecanoic acid
+4-(octyloxy)benzoic acid
+Fumaric acid
+Valproic acid
+10-Undecenoic acid
+Docosatrienoic Acid
+Flavin mononucleotide
+PE (16:1e/20:5)
+PC (16:0/22:6)
+PC (16:1/20:5)
+PC (17:1/18:1)
+LPA 18:2
+Uridine monophosphate (UMP)
+o-Veratraldehyde
+4-Coumaric acid
+N'-[4-(trifluoromethyl)benzoyl]-6-quinoxalinecarbohydrazide
+Cyclic adenosine diphosphate-ribose
+Metanephrine
+5-Aminopentanoate
+(??)18-HEPE
+11(Z),14(Z)-Eicosadienoic Acid
+??-D-Mannose 1-phosphate
+15-OxoEDE
+Feruloyl Putrescine
+UDP-N-acetyl-alpha-D-glucosamine
+(??)12(13)-DiHOME
+Methyltestosterone
+Glycerol-3-phosphate
+Myristic Acid
+2-(2-chlorophenyl)-1-cyclohexyl-6-oxopiperidine-3-carboxylic acid
+3-[4-methyl-1-(2-methylpropanoyl)-3-oxocyclohexyl]butanoic acid
+4-Nitrophenyl 2-acetamido-2-deoxy-??-D-glucopyranoside
+Gly-Ile
+DGMG (18:2)
+2,4-Dinitrophenol
+LPE 16:2
+2'-Deoxyguanosine 5'-monophosphate (dGMP)
+3-Phosphoglyceric acid
+PE (16:0/18:1)
+2-deoxyglucose-6-phosphate
+LPS 22:6
+Biopterin
+3,8,9-trihydroxy-10-propyl-3,4,5,8,9,10-hexahydro-2H-oxecin-2-one
+PE (16:2e/20:4)
+PS (18:0/18:1)
+lithocholic acid
+Uridine diphosphate glucose
+PE (18:0/20:3)
+N'1-[1-(2-hydroxyphenyl)ethylidene]-3-methoxybenzene-1-carbohydrazide
+LPC 22:5
+Glycochenodeoxycholic Acid (sodium salt)
+o-Cresol
+Homovanillic acid
+Dimetghyl 4-Hydroxyisophthalate
+Myricitrin
+N-Lauroylsarcosine
+LPE 18:3
+12,13-EODE
+Phe-Phe
+5'-Deoxy-5'-(Methylthio)Adenosine
+12-epi Leukotriene B4
+LPC 20:5
+Lauric Acid
+2-Hydroxymyristic acid
+Glycocholic acid
+Porphobilinogen
+Isorhamnetin-3-glucoside
+SM (d14:1/22:0)
+trans-10-Heptadecenoic Acid
+Trifolin
+LysoPE 18:2
+20-hydroxy Leukotriene B4
+PE (18:1/22:6)
+15(S)-HpETE
+PC (5:0/13:1)
+Acetylcarnitine
+LPC 17:1
+D-myo-Inositol 1,4-bisphosphate
+4-Methoxycinnamic Acid
+SM (d14:2/22:0)
+LPE 15:0
+Lysops 22:5
+OxPS (18:0-18:1+3O)
+LPE 16:3
+Lysopc 16:1
+Nicotinamide adenine dinucleotide
+LPE 22:3
+Cmp_257
+2-Phenylpropionic acid
+PC (14:0/15:0)
+FAHFA (18:1/20:3)
+Dl-3-Hydroxy-kynurenine
+Maltotriose
+Asaraldehyde
+LPS 20:4
+3,4-Dimethylbenzoic acid
+LPC 20:3
+Erucic acid
+3-Oxo-7alpha,12alpha-hydroxy-5beta-cholanoic acid
+N-Carbamyl-L-glutamicacid
+3'-Dephosphocoenzyme A
+PE (14:0/16:1)
+PE (14:0/22:6)
+PC (16:1/16:1)
+PE (18:1/22:5)
+LPE 20:1
+FAHFA (16:0/18:2)
+13,14-dihydro-15-keto Prostaglandin A2
+Liquiritigenin
+Prostaglandin E1
+LPC 22:4
+LPE 17:0
+4-Hydroxyisoleucine
+Glycodeoxycholic Acid (hydrate)
+5 methyl THF
+N6-Succinyl Adenosine
+Pregnenolone
+(??)19(20)-DiHDPA
+Malonic acid
+7-Hydroxy-4-chromone
+4-Hydroxybenzylcyanide
+LPC 14:1
+17-AAG
+Pantetheine
+N1-{3-[2-(2-pyridyl)ethyl]phenyl}-4-chlorobenzene-1-sulfonamide
+tert-butyl 4-{2-[(4-chlorobenzoyl)amino]ethyl}piperazine-1-carboxylate
+11-keto Testosterone (CRM)
+Quercetin-3-O-beta-glucopyranosyl-6'-acetate
+LPC 20:1
+1-(2,4-dihydroxyphenyl)-2-(3,5-dimethoxyphenyl)propan-1-one
+Ala-trp
+dCDP
+8,15-Dihete
+Palmitic Acid
+Uridine
+LPE 20:4
+Citric acid
+LPE 22:6
+LPE 22:5
+4-(4-nitrophenylazo)aniline
+Quinic acid
+Arachidonic acid
+LPE 18:1
+Palmitoleic Acid
+LPE 22:4
+LPE 18:2
+Ala-Leu
+Gly-Phe
+N-Acetylvaline
+LPE 18:0
+LPE 20:5
+LPE 16:1
+gamma-Glutamylleucine
+Lysops 22:6
+LPE 14:0
+Thymidine
+LPC 14:0
+LPC 22:6
+LPE 17:1
+Phenylacetylglycine
+Stearic Acid
+L-Cysteine-glutathione gisulfide
+Gamma-Glu-Leu
+Tetradecanedioic acid
+13(S)-HOTrE
+N-Acetyl-D-tryptophan
+Daidzein
+Docosahexaenoic Acid
+LysoPE 18:0
+Methandrostenolone
+Gly-Tyr-Ala
+N-Acetyl-L-methionine
+Lysope 18:1

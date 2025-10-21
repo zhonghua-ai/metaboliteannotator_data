@@ -1,0 +1,138 @@
+L-Alanyl-L-proline	83525
+L-cis-Cyclo(aspartylphenylalanyl)	119494
+L-Leucyl-L-Valine	6993116
+L-Malate	5459792
+Lesopitron	60813
+Leucine-beta-naphthylamide	102475
+Leucyl-Histidine	6992828
+Lisofylline	501254
+Loureirin D	13939318
+Lovastatin acid	64727
+lysine phosphoester	57260798
+LysoPE(0:0/14:0)	53480919
+LysoPE(0:0/15:0)	53480921
+LysoPE(0:0/16:0)	53480922
+LysoPE(0:0/20:0)	53480930
+LysoPE(0:0/20:1(11Z))	53480931
+LysoPE(0:0/20:2(11Z,14Z))	53480932
+LysoPE(18:2w6/0:0)	52925130
+LysoPG(16:0/0:0)	42607483
+LysoPG(18:1(9Z)/0:0)	9547135
+LysoPI(18:2(9Z,12Z)/0:0)	11124828
+Lysyl-aspartyl-glutamyl-leucine	123910
+MeAIB	75725
+MEDICA 16	121871
+Methoxybrassenin A	101618767
+Methyl (3x,10R)-dihydroxy-11-dodecene-6,8-diynoate 10-glucoside	131752977
+Methyl 3,4-dihydroxy-5-prenylbenzoate 3-glucoside	131752776
+MG(0:0/24:1(15Z)/0:0)	53480973
+MG(22:2(13Z,16Z)/0:0/0:0)	53480991
+minocycline	54675783
+Mytilin B	21774735
+Mytilin B	6857486
+N-(1-Deoxy-1-fructosyl)phenylalanine	101039148
+N-(1-Deoxy-1-fructosyl)proline	131752381
+N-(4-Amino-5-methoxy-2-methylphenyl)benzamide	66830
+N-(5-Amino-2-hydroxybenzoyl)glycine	10353049
+N-Arachidonoyl Lysine	156963065
+N-benzoyl-L-aspartic acid	205448
+N-decanoylglycine	1712391
+N-Ethyl-N-(2-hydroxy-3-sulfopropyl)-3,5-dimethoxyaniline	23677928
+N-Lactoyl-Phenylalanine	11075454
+N-Lauroyl Phenylalanine	14509918
+N-Linoleoyl Lysine	156963048
+N-Linoleoyl Methionine	20301252
+N-Methylcalystegine C1	101415075
+N-Myristoyl Serine	89494
+N-Nonanoylglycine	10176752
+N-Oleoyl Arginine	10003275
+N-Oleoyl Glutamine	52922072
+N-oleoyl glycine	6436908
+N-oleoyl threonine	52922063
+N-Palmitoyl Glutamine	52922071
+N-Palmitoyl Methionine	486207
+N-Palmitoyl phenylalanine	181534
+N-Palmitoyltaurine	14504290
+N-Stearoyl Lysine	18761004
+N-Succinyl-L-glutamate 5-semialdehyde	440848
+N-Undecanoylglycine	454092
+N2-(gamma-Glutamyl)-4-carboxyphenylhydrazine	4625778
+N6-(L-1,3-Dicarboxypropyl)-L-lysine	160556
+Neuromedin B (1-3)	53481577
+Neurotensin 11-13	53481585
+Nicotine glucuronide	71751013
+Nigerloxin	10378172
+NMNH	9974249
+Nomilinic acid	124708033
+Nomilinic acid	129008860
+Nomilinic acid	131751863
+Nomilinic acid	162978917
+Nomilinic acid	76315917
+Norbolethone	66255
+Normeperidine	32414
+Notoginsenoside R10	131752529
+O-glutarylcarnitine	71464488
+Oleoyltaurine	6437033
+Oleyl alcohol	5284499
+Osmundalin	5249536
+p-Cresyl sulfate	4615423
+p-Hydroxyphenylacetylglycine	440732
+Palmitoylglycine	151008
+Perilloside A	3086657
+Perindopril Acyl-beta-D-glucuronide	45040207
+Perindopril Acyl-beta-D-glucuronide	71751527
+Persin	6443027
+Phenethylamine glucuronide	191195
+Phenylalanylalanine	5488196
+Phenylalanyltryptophan	134906
+Phthalic acid mono-2-ethylhexyl ester	20393
+Porrigenin A	44566819
+Pregnanetriolone	254631
+Prenyl glucoside	14239303
+Prephenic acid	1028
+Prolyl-Methionine	7408173
+Propionic acid, 2-methyl-2-((piperidinomethyl)thio)-	3021749
+Protocatechualdehyde	8768
+Pteroic acid	135398749
+Pyrogallol-2-O-glucuronide	122553541
+Pyropheophorbide-a	161456
+Pyropheophorbide-a	3819540
+Pyropheophorbide-a	135778447
+Pyropheophorbide-a	135985123
+Salvianolic acid G	11530200
+Schidigeragenin B	10502675
+Schidigeragenin B	85162567
+Sclareolide	929262
+Sebacic acid	5192
+Secasterone	10478758
+Semilepidinoside B	100927770
+Semilepidinoside B	131751376
+Serylalanine	7009579
+Seryltryptophan	14409364
+Shoyuflavone B	10001145
+Stearoylglycine	95070
+Stercobilinogen	9548718
+Suberic acid	10457
+Syringic acid glucuronide	134202802
+Tetracosapentaenoic acid (24:5n-6)	14505435
+TG(10:0/8:0/i-15:0)	131779519
+TG(16:0/10:0/8:0)	131811683
+Threonylasparagine	44232358
+Threonylglutamic acid	7020163
+Threonylglutamine	7016085
+Threonylglutamine	3618482
+Torvoside G	102444970
+Trans-2, 3, 4-Trimethoxycinnamate	735841
+trans-p-Feruloyl-beta-D-glucopyranoside	13962928
+Tryptophyl-Isoleucine	11681245
+Tryptophyl-Proline	14409732
+Tyrosyl-alanyl-glycine	5486959
+Tyrosyl-Proline	9795637
+Uralenneoside	132594
+Urobilin	5280819
+Urothion	135565297
+Ustiloxin D	157840
+Vanillin glucuronide	178806
+Yucalexin B'11	14191190
+Yucalexin B5	131751681
+

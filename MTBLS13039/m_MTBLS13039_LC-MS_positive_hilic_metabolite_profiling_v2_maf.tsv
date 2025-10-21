@@ -1,0 +1,374 @@
+database_identifier	chemical_formula	smiles	inchi	metabolite_identification	mass_to_charge	fragmentation	modifications	charge	retention_time	taxid	species	database	database_version	reliability	uri	search_engine	search_engine_score	smallmolecule_abundance_sub	smallmolecule_abundance_stdev_sub	smallmolecule_abundance_std_error_sub	CTR104	CTR103	CTR108	CTR101	CTR109	CTR110	CTR111	CTR112	CTR105	CTR106	CTR102	CTR107	CTR205	CTR204	CTR201	CTR206	CTR202	CTR207	CTR203	HC104	HC105	HC103	HC106	HC101	HC107	HC108	HC102	HC109	HC110	HC203	HC207	HC208	HC205	HC209	HC201	HC206	HC204	HC202	HT107	HT110	HT111	HT102	HT103	HT106	HT108	HT105	HT104	HT101	HT109	HT201	HT202	HT203	HT205	HT206	HT204	H107	H102	H103	H108	H101	H109	H110	H104	H105	H106	H205	H210	H202	H204	H207	H201	H208	H203	H209	H206	QC01	QC02	QC03	QC04	QC05	QC06	QC07	QC08	QC09
+				Creatinine	114.0664437				184.299																																																																																															
+				1-Butylamine	74.09710362				38.1689																																																																																															
+				3,3,5-triiodo-L-thyronine-beta-D-glucuronoside	132.1021699				285.148																																																																																															
+				1-Methylnicotinamide	137.071257				323.84																																																																																															
+				Pyrrolidine	72.0815141				301.6315																																																																																															
+				L-Alloisoleucine	132.1022075				295.888																																																																																															
+				N-Ethylacetamide	88.07628784				47.4283																																																																																															
+				Indole-3-carbinol	130.0654963				44.86435																																																																																															
+				D-Proline	116.0709244				329.693																																																																																															
+				Adenine	136.0621311				261.051																																																																																															
+				L-Gulose	203.0529056				311.1585																																																																																															
+				L-Proline	116.0709974				533.526																																																																																															
+				Pentanenitrile	84.08136346				542.483																																																																																															
+				2-Propylpiperidine	128.1437058				225.838																																																																																															
+				Uracil	113.0349918				177.435																																																																																															
+				Betaine	118.0866492				319.214																																																																																															
+				Beta-Aminopropionitrile	71.0610976				48.47005																																																																																															
+				Hypoxanthine	137.0460185				183.1635																																																																																															
+				Creatine	132.0770334				178.569																																																																																															
+				Daidzein	255.0653325				24.3779																																																																																															
+				Methyl 2-aminobenzoate	152.0709724				397.5655																																																																																															
+				Cytosine	112.0510358				188.8815																																																																																															
+				N-Nitroso-pyrrolidine	101.0714724				5.06138																																																																																															
+				5-[2H-Pyrrol-4-(3H)-ylidenemethyl]-2-furanmethanol	178.0866807				366.421																																																																																															
+				N2,N2-Dimethylguanosine	312.1301397				210.977																																																																																															
+				2,5-Dihydro-2,4-dimethyloxazole	100.0761398				45.1128																																																																																															
+				Trigonelline	138.0551727				305.3085																																																																																															
+				Valproic acid glucuronide	321.1572384				74.6394																																																																																															
+				Acetaminophen	152.0710866				322.666																																																																																															
+				L-Carnitine	162.1127968				384.82																																																																																															
+				Cotinine	177.1025704				54.08055																																																																																															
+				Taurine	126.0223946				314.601																																																																																															
+				2-Pyridylacetic acid	138.0529206				328.559																																																																																															
+				2,5-Dihydro-2,4,5-trimethyloxazole	114.0917818				38.7851																																																																																															
+				Thiiraneacetonitrile	100.022081				248.8215																																																																																															
+				2-Pyrrolidinone	86.06063536				74.7832																																																																																															
+				Lauroyl diethanolamide	288.2532576				5.06336																																																																																															
+				L-trans-5-Hydroxy-2-piperidinecarboxylic acid	146.0813713				109.5285																																																																																															
+				Diethanolamine	106.0868144				337.028																																																																																															
+				2-Phenylethanol	105.070372				33.04675																																																																																															
+				D-Asparagine	133.0611899				414.208																																																																																															
+				3beta,6beta-Dihydroxynortropane	144.1021972				290.991																																																																																															
+				Cytarabine	244.0929589				259.082																																																																																															
+				(R)-mandelic Acid	135.0443327				153.334																																																																																															
+				3-Ethylpyridine	108.0812594				709.779																																																																																															
+				Nervonyl carnitine	102.1282342				201.75																																																																																															
+				2-Methylbutyrylglycine	160.097189				313.449																																																																																															
+				Aniline	94.06561802				74.6395																																																																																															
+				Acetylhydrazine	75.05603713				359.018																																																																																															
+				Pyridine	80.05011405				48.3498																																																																																															
+				Glycyl-Valine	175.1082029				335.562																																																																																															
+				Beta-Guanidinopropionic acid	132.0768859				368.739																																																																																															
+				Inosine	269.0881612				235.093																																																																																															
+				2-Methyl-2-cyclopenten-1-one	97.06532794				33.48625																																																																																															
+				Metenamine	141.1138125				397.5845																																																																																															
+				Squamolone	129.0662371				78.144																																																																																															
+				3-Amino-2-piperidone	115.0870979				337.992																																																																																															
+				gamma-Aminobutyric acid	104.0711307				356.934																																																																																															
+				Methyl pentyl disulfide	151.0617723				96.34875																																																																																															
+				Pyrimidine	81.04544025				395.2605																																																																																															
+				Triethylamine	102.128256				180.876																																																																																															
+				1H-Indole-3-carboxaldehyde	146.0603242				36.9996																																																																																															
+				DL-Glutamate	148.0606955				179.073																																																																																															
+				Solasodine	414.3365547				100.8265																																																																																															
+				Arecaidine	142.0866268				334.409																																																																																															
+				N6-Methyladenosine	282.1197172				306.449																																																																																															
+				2-O-Methylcytosine	126.0665682				206.278																																																																																															
+				D-Pipecolic acid	130.0865589				328.558																																																																																															
+				3-(2-Furanylmethylene)pyrrolidine	150.0916004				216.665																																																																																															
+				28-Glucosyl-3b,23-dihydroxy-12,19(29)-ursadien-28-oate 3-arabinoside	765.4525118				307.6645																																																																																															
+				(9S,10E,12Z,15Z)-9-Hydroxy-10,12,15-octadecatrienoic acid	277.2161701				106.08																																																																																															
+				5-Ethyl-2,4-dimethyloxazole	126.0916579				67.7794																																																																																															
+				Citrulline	176.1034033				410.427																																																																																															
+				(+)-2,3-Dihydro-3-methyl-1H-pyrrole	84.08141209				291.2685																																																																																															
+				N4-Acetylcytidine	286.1033114				178.582																																																																																															
+				L-Lysine	147.1129574				542.4785																																																																																															
+				(2R)-2-Hydroxy-2-methylbutanenitrile	100.0762505				389.5415																																																																																															
+				Alpha-dimorphecolic acid	279.2317987				153.5295																																																																																															
+				5'-Methylthioadenosine	298.0968452				92.2304																																																																																															
+				Octadecylamine	270.3155281				159.137																																																																																															
+				N-Methyl-a-aminoisobutyric acid	118.086721				347.35																																																																																															
+				Trimethylaminoacetone	116.1074222				229.309																																																																																															
+				LysoPC(20:4(5Z,8Z,11Z,14Z))	544.3403178				215																																																																																															
+				1-Pyrroline-2-carboxylic acid	114.0555149				363.833																																																																																															
+				Biliverdin	583.2559214				260.828																																																																																															
+				Cynarasaponin F	781.4469055				308.661																																																																																															
+				Periandrin V	779.4307618				260.7785																																																																																															
+				2-Hydroxypyridine	96.0449263				92.9268																																																																																															
+				L-Methionine	150.0585714				103.726																																																																																															
+				L-Acetylcarnitine	204.1232535				326.19																																																																																															
+				Uridine	245.0769458				177.4095																																																																																															
+				5-Aminopentanamide	117.1027026				302.9315																																																																																															
+				3',4'-Dihydrodiol	287.1003058				244.8																																																																																															
+				(?¡À)-erythro-Isoleucine	132.1022219				154.64																																																																																															
+				4-Amino-2-methylenebutanoic acid	116.0711232				434.0335																																																																																															
+				DL-2-Aminooctanoic acid	160.1335032				249.494																																																																																															
+				Acetamidopropanal	116.0710292				102.07																																																																																															
+				Trimethylamine N-oxide	76.07637176				348.591																																																																																															
+				Isoleucyl-Alanine	203.1393464				253.4775																																																																																															
+				Phytosphingosine	318.3002701				61.19515																																																																																															
+				5,6,7-trihydroxy-2-phenyl-4H-chromen-4-one	271.0602784				24.3779																																																																																															
+				Ganodermic acid TQ	511.3470715				229.305																																																																																															
+				2-Acetyl-3-ethylpyrazine	151.0869367				263.238																																																																																															
+				Leucyl-Threonine	233.1500197				255.816																																																																																															
+				L-Arginine	175.1191289				537.378																																																																																															
+				5-Oxohexanal	115.0757971				34.81905																																																																																															
+				Valyl-Proline	215.1393788				338.017																																																																																															
+				Valyl-Lysine	246.18148				555.15																																																																																															
+				N-Ornithyl-L-taurine	240.1021379				239.663																																																																																															
+				Isobornyl propionate	144.1022159				302.994																																																																																															
+				Dihydrouracil	115.0506426				177.4545																																																																																															
+				Homoarecoline	170.117774				57.535																																																																																															
+				4-Acetylimidazo[4,5-c]pyridine	162.0664987				227.118																																																																																															
+				LysoPE(18:3(6Z,9Z,12Z)/0:0)	476.2770201				228.15																																																																																															
+				Garcinia lactone dibutyl ester	303.1414778				246.0035																																																																																															
+				2,3,4,5,6,7-Hexahydrocyclopent[b]azepin-8(1H)-one	152.1073336				43.8567																																																																																															
+				L-Phenylalanine	166.0866248				299.251																																																																																															
+				Nicotine	163.1231785				67.7388																																																																																															
+				8-Hydroxypurine	139.0617347				402.487																																																																																															
+				Pectin	151.0617194				155.705																																																																																															
+				Indoxyl sulfate	214.0171124				26.7207																																																																																															
+				Ecgonine	186.1129133				354.06																																																																																															
+				N,O-Didesmethylvenlafaxine	250.1777052				573.3085																																																																																															
+				Furcelleran	478.1977312				259.687																																																																																															
+				N1-Methyl-4-pyridone-3-carboxamide	153.0661483				82.8366																																																																																															
+				5-Imino-2-methyl-1-cyclopenten-1-ol	112.0761372				52.9227																																																																																															
+				4-Guanidinobutanoic acid	146.0928073				447.2855																																																																																															
+				2-(Methylamino)benzoic acid	152.0709319				252.8335																																																																																															
+				1H-Indole-2,3-dione	148.0396178				46.1009																																																																																															
+				Asymmetric dimethylarginine	203.1504562				513.901																																																																																															
+				Fagomine	148.0971415				318.064																																																																																															
+				Glutaminyl-Gamma-glutamate	275.1352066				443.424																																																																																															
+				Racemethionine	150.0586631				304.1165																																																																																															
+				Docosahexaenoyl Ethanolamide	372.29307				60.8448																																																																																															
+				Allysine	146.0815414				322.674																																																																																															
+				1-(2-Furanylmethyl)-1H-pyrrole	148.0759068				26.7102																																																																																															
+				ar-Artemisene	271.242083				195.974																																																																																															
+				D-Ornithine	133.0976008				442.486																																																																																															
+				3-Indoleacetonitrile	157.0763539				36.89185																																																																																															
+				L-cis-3-Amino-2-pyrrolidinecarboxylic acid	131.0818508				225.867																																																																																															
+				1,1'-[1,12-Dodecanediylbis(oxy)]bisbenzene	355.2631359				243.647																																																																																															
+				Benzaldehyde	107.0496685				251.4165																																																																																															
+				Oxoamide	193.0974894				74.6159																																																																																															
+				Cortisol	363.2253419				73.3528																																																																																															
+				L-Glutamine	147.0766527				532.879																																																																																															
+				2-Pyrrolidineacetic acid	130.0865917				291.2755																																																																																															
+				3-Methylglutarylcarnitine	290.1598002				272.594																																																																																															
+				LysoPE(0:0/20:5(5Z,8Z,11Z,14Z,17Z))	500.2763565				226.671																																																																																															
+				Triethanolamine	150.112767				154.593																																																																																															
+				3-Amino-1,4-dimethyl-5H-pyrido[4,3-b]indole	212.1184772				139.618																																																																																															
+				Glycylglycylglycine	190.0827297				309.976																																																																																															
+				D-Alanine	90.05559104				385.963																																																																																															
+				5-Aminopentanal	102.0919026				335.623																																																																																															
+				1-(beta-D-Ribofuranosyl)-1,4-dihydronicotinamide	257.1132928				176.2895																																																																																															
+				5,7,3'-Trihydroxy-4'-methoxyflavanone	303.0863149				26.7188																																																																																															
+				Phenylalanyl-Serine	253.1184208				254.992																																																																																															
+				Butyrylcarnitine	232.1545974				281.9975																																																																																															
+				Glycerophosphocholine	258.110296				405.9125																																																																																															
+				N-Acryloylglycine	130.0502863				274.5125																																																																																															
+				Piperidine	86.09704522				295.8825																																																																																															
+				1-Methyl-1,3-cyclohexadiene	95.08606212				94.0735																																																																																															
+				Phenylalanyl-Isoleucine	279.1704758				197.115																																																																																															
+				N-Methylnicotinamide	137.0712087				45.019																																																																																															
+				Schleicherastatin 5	445.3677801				30.24																																																																																															
+				Quinic acid	164.1072383				74.8712																																																																																															
+				Ureidopropionic acid	133.0611519				398.842																																																																																															
+				2-Methyl-3-(2-propenyl)pyrazine	135.0920064				235.4885																																																																																															
+				Indole	118.0655721				279.6165																																																																																															
+				SM(d18:1/16:0)	703.5738739				208.654																																																																																															
+				Desloratadine	156.0684186				44.9636																																																																																															
+				Acetic anhydride	103.0395354				372.318																																																																																															
+				apo-[3-methylcrotonoyl-CoA:carbon-dioxide ligase (ADP-forming)]	174.1241075				333.336																																																																																															
+				alpha-Hydroxytamoxifen	388.2305646				431.7225																																																																																															
+				L-Kynurenine	209.0923015				285.363																																																																																															
+				Lactosylceramide (d18:1/16:0)	862.6258529				209.839																																																																																															
+				Threoninyl-Phenylalanine	267.1342112				247.8385																																																																																															
+				Acetone cyanohydrin	86.06064763				103.17																																																																																															
+				N2-gamma-Glutamylglutamine	276.1191461				449.807																																																																																															
+				Formiminoglutamic acid	175.0717349				231.852																																																																																															
+				5-Methylcytosine	126.0665943				178.555																																																																																															
+				4-Hydroxy-2,6-dimethylaniline	138.0915955				52.9534																																																																																															
+				Valyl-Valine	217.1550182				408.059																																																																																															
+				L-alpha-Amino-1H-pyrrole-1-hexanoic acid	197.1288092				80.3145																																																																																															
+				5-Hydroxy-L-tryptophan	221.0922669				50.5667																																																																																															
+				Imidazole-4-acetaldehyde	111.0557181				122.7505																																																																																															
+				SM(d16:1/24:1(15Z))	785.6526502				204.1015																																																																																															
+				3-Acetyl-2,7-naphthyridine	173.0712608				51.75695																																																																																															
+				Quindoxin	163.050745				274.846																																																																																															
+				Ornithine	133.0975846				502.8395																																																																																															
+				Diaminopimelic acid	191.1012585				271.17																																																																																															
+				2-(3,4-Dihydroxybenzoyloxy)-4,6-dihydroxybenzoate	307.0439171				235.092																																																																																															
+				PC(20:3(5Z,8Z,11Z)/P-18:0)	796.6222553				114.118																																																																																															
+				Homocysteine thiolactone	118.0326204				241.664																																																																																															
+				Aspartylphenylalanine	281.11329				365.128																																																																																															
+				Vinylacetylglycine	144.0658351				253.681																																																																																															
+				Lutein	568.4277908				32.4681																																																																																															
+				1-Tridecene-3,5,7,9,11-pentayne	163.053881				300.5935																																																																																															
+				6-Chloro-N-(1-methylethyl)-1,3,5-triazine-2,4-diamine	188.0709437				283.121																																																																																															
+				Koeniginequinone A	242.0791091				425.675																																																																																															
+				D-1-Amino-2-pyrrolidinecarboxylic acid	131.0818825				329.692																																																																																															
+				Ethylbenzene	107.0860127				33.5503																																																																																															
+				L-alpha-Aspartyl-L-hydroxyproline	247.0927213				337.0345																																																																																															
+				4,5-Dimethyloxazole	98.06063124				253.772																																																																																															
+				Mangiferdesmethylursanone	429.3727782				45.1128																																																																																															
+				L-Glutamic acid	148.0607689				450.4																																																																																															
+				9-HOTE	295.2267627				50.8624																																																																																															
+				PC(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/20:1(11Z))	860.6161264				163.687																																																																																															
+				Guanosine	284.0989633				284.196																																																																																															
+				Histidinyl-Phenylalanine	303.1452497				309.98																																																																																															
+				Calystegin A3	160.0971105				82.6666																																																																																															
+				4-Hydroxy-1H-indole-3-acetonitrile	173.0711694				153.347																																																																																															
+				1-(2,3-Dihydro-6,7-dimethyl-1H-pyrrolizin-5-yl)-2-hydroxy-1-propanone	208.1333355				218.9955																																																																																															
+				Dethiobiotin	215.1392256				287.626																																																																																															
+				2,5-Dimethyl-1H-pyrrole	96.08130103				74.61475																																																																																															
+				hesperetin 3'-O-sulfate	383.0431782				27.86845																																																																																															
+				Benzeneacetonitrile	118.0655428				31.3769																																																																																															
+				3-beta-Hydroxy-4-beta-methyl-5-alpha-cholest-7-ene-4-alpha-carbaldehyde	429.3728001				182.037																																																																																															
+				6-Methylnicotinamide	151.0967301				58.6297																																																																																															
+				(3R, 6'Z)-3,4-Dihydro-8-hydroxy-3-(6-pentadecenyl)-1H-2-benzopyran-1-one	373.273839				243.651																																																																																															
+				PC(16:0/16:0)	734.5704244				147.7335																																																																																															
+				(R)-Dihydromaleimide	100.0398492				179.699																																																																																															
+				Schidigeragenin C	431.3159517				201.76																																																																																															
+				SM(d17:1/24:1(15Z))	799.6690069				202.9685																																																																																															
+				2-Methoxy-3-methylpyrazine	125.0713523				229.483																																																																																															
+				Argininic acid	176.1034246				450.897																																																																																															
+				PC(20:2(11Z,14Z)/15:0)	772.5842126				171.7025																																																																																															
+				Thiomorpholine 3-carboxylate	148.0396337				235.385																																																																																															
+				2-Methylbutyroylcarnitine	246.1701605				265.197																																																																																															
+				PC(18:2(9Z,12Z)/15:0)	744.5546364				174.084																																																																																															
+				5-Heneicosyl-1,3-benzenediol	405.3727222				50.76735																																																																																															
+				Lyciumoside VII	939.4874394				320.385																																																																																															
+				2-Methyl-1,3-cyclohexadiene	95.08604927				74.6412																																																																																															
+				Hexacosanoyl carnitine	540.4997788				191.2235																																																																																															
+				Polyoxyethylene (600) monoricinoleate	341.3048336				217.662																																																																																															
+				(?¡À)-Tryptophan	205.0975054				283.099																																																																																															
+				stearoyl sphingomyelin	731.606217				206.317																																																																																															
+				Coutaric acid	350.207479				58.6302																																																																																															
+				Isovalerylglycine	160.0972467				352.163																																																																																															
+				PC(20:4(8Z,11Z,14Z,17Z)/P-18:0)	794.6063911				149.95																																																																																															
+				PI(18:1(9Z)/18:1(9Z))	880.5904153				219.108																																																																																															
+				Glycocholic acid	466.3167185				274.9145																																																																																															
+				Glycylproline	173.0925338				338.213																																																																																															
+				PC(18:1(11Z)/14:0)	732.5539902				162.5745																																																																																															
+				Lepidiumterpenoid	405.3727594				178.555																																																																																															
+				Mollicellin A	383.1164031				315.773																																																																																															
+				6-Methyl-3,5-heptadien-2-one	125.0964657				33.6075																																																																																															
+				3-Hydroxy-1-phenyl-1-eicosanone	389.3414007				177.416																																																																																															
+				3-Methylguanine	166.0726065				205.219																																																																																															
+				Tetracosahexaenoic acid	357.2787167				178.577																																																																																															
+				PC(16:0/P-16:0)	718.5749726				171.717																																																																																															
+				5-Butyl-2-ethyloxazole	154.1227524				40.4728																																																																																															
+				LysoPC(16:1(9Z)/0:0)	494.324926				223.528																																																																																															
+				1-Ethyl-1H-pyrrole-2-carboxaldehyde	124.0759808				74.6334																																																																																															
+				1-Cyano-2-hydroxy-3-butene	98.06051622				74.62155																																																																																															
+				4-Methoxy-5-(3,7,11,15-tetramethyl-2,6,10,14-hexadecatetraenyl)-1,3-benzenediol	413.3053837				202.2295																																																																																															
+				Methoxypyrazine	111.0557776				210.881																																																																																															
+				PC(22:4(7Z,10Z,13Z,16Z)/16:0)	810.5999369				166.063																																																																																															
+				Glutamylvaline	247.1290537				463.67																																																																																															
+				1-Methylguanosine	298.114601				214.414																																																																																															
+				4,8 Dimethylnonanoyl carnitine	330.2636011				214.364																																																																																															
+				Sphinganine	302.3053553				132.5755																																																																																															
+				PC(20:5(5Z,8Z,11Z,14Z,17Z)/P-18:0)	792.589438				61.93915																																																																																															
+				Phenylalanyl-Tryptophan	352.1657337				199.4085																																																																																															
+				D-Mannose	181.072272				58.6733																																																																																															
+				6,10,14-Trimethyl-5,9,13-pentadecatrien-2-one	263.2368961				105.459																																																																																															
+				PC(18:3(6Z,9Z,12Z)/18:1(11Z))	782.5686247				168.299																																																																																															
+				Hexadecanedioic acid mono-L-carnitine ester	430.3165974				295.958																																																																																															
+				Decanoylcarnitine	316.2481243				221.238																																																																																															
+				N-Acetylserine	148.0606966				84.96825																																																																																															
+				PC(18:3(6Z,9Z,12Z)/15:0)	742.5387965				174.021																																																																																															
+				SM(d18:1/24:1(15Z))	813.6830707				202.96																																																																																															
+				Furanofukinin	249.1851064				206.364																																																																																															
+				PC(22:5(7Z,10Z,13Z,16Z,19Z)/16:0)	808.585592				197.0395																																																																																															
+				DG(18:3(9Z,12Z,15Z)/15:0/0:0)	577.4831939				150.6795																																																																																															
+				PC(18:4(6Z,9Z,12Z,15Z)/18:1(11Z))	780.5532207				169.42																																																																																															
+				Tyramine-O-sulfate	218.0484141				199.473																																																																																															
+				6-Hydroxy-1H-indole-3-acetamide	191.0818132				47.1519																																																																																															
+				PC(22:5(4Z,7Z,10Z,13Z,16Z)/20:5(5Z,8Z,11Z,14Z,17Z))	854.5685894				161.507																																																																																															
+				PI(20:1(11Z)/18:2(9Z,12Z))	889.5735561				216.613																																																																																															
+				PC(22:5(7Z,10Z,13Z,16Z,19Z)/16:1(9Z))	806.5691661				115.913																																																																																															
+				(R)-Pelletierine	142.1229519				33.6823																																																																																															
+				PC(22:2(13Z,16Z)/16:1(9Z))	812.6129518				167.2015																																																																																															
+				N-Desmethylaminopyrine	218.1289341				44.8232																																																																																															
+				DG(15:0/18:3(6Z,9Z,12Z)/0:0)	577.4833474				104.188																																																																																															
+				PC(P-18:1(11Z)/22:6(4Z,7Z,10Z,13Z,16Z,19Z))	816.5903777				161.475																																																																																															
+				Montecristin	575.5032144				221.023																																																																																															
+				PC(20:3(8Z,11Z,14Z)/14:0)	756.5537055				144.187																																																																																															
+				PC(14:1(9Z)/P-18:0)	716.5580275				169.467																																																																																															
+				PC(22:5(4Z,7Z,10Z,13Z,16Z)/P-18:0)	820.6207789				108.9555																																																																																															
+				PC(P-18:1(11Z)/22:5(4Z,7Z,10Z,13Z,16Z))	818.6055005				162.714																																																																																															
+				PC(16:1(9Z)/16:1(9Z))	730.5382565				147.651																																																																																															
+				PC(16:1(9Z)/P-18:0)	744.5907775				137.3525																																																																																															
+				PC(20:5(5Z,8Z,11Z,14Z,17Z)/P-18:1(11Z))	790.5741854				163.252																																																																																															
+				4-Hydroxy-2-butenoic acid gamma-lactone	85.02902002				326.19																																																																																															
+				PC(18:0/18:0)	790.6237555				170.542																																																																																															
+				PC(P-18:1(11Z)/22:2(13Z,16Z))	824.6536342				163.7785																																																																																															
+				3-(5-Methyl-2-furanyl)butanal	153.0912833				33.6146																																																																																															
+				5-Hexyltetrahydro-2-furanoctanoic acid	299.2578994				152.373																																																																																															
+				LysoPC(18:0)	524.3743775				48.4205																																																																																															
+				PC(24:1(15Z)/18:4(6Z,9Z,12Z,15Z))	864.6469724				163.753																																																																																															
+				PC(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/20:2(11Z,14Z))	858.5994662				62.08905																																																																																															
+				(E)-2,6-Dimethyl-2,5-heptadienoic acid	155.1069464				33.6171																																																																																															
+				PC(20:1(11Z)/20:4(5Z,8Z,11Z,14Z))	836.6150456				164.981																																																																																															
+				LysoPC(22:5(4Z,7Z,10Z,13Z,16Z))	570.3560956				216.668																																																																																															
+				(Z)-6-Tetradecene-1,3-diyne-5,8-diol	221.1538198				178.585																																																																																															
+				LysoPC(18:2(9Z,12Z))	520.3399581				220.2375																																																																																															
+				PC(22:5(7Z,10Z,13Z,16Z,19Z)/20:4(5Z,8Z,11Z,14Z))	856.5832708				60.9561																																																																																															
+				3-Hydroxyisovalerylcarnitine	262.1652159				326.19																																																																																															
+				PC(20:4(5Z,8Z,11Z,14Z)/20:4(8Z,11Z,14Z,17Z))	830.5689304				164.8125																																																																																															
+				L,L-Cyclo(leucylprolyl)	211.1443614				65.4723																																																																																															
+				LysoPC(16:0)	496.3398561				219.0925																																																																																															
+				PC(20:4(8Z,11Z,14Z,17Z)/14:0)	754.5373028				170.615																																																																																															
+				Dihydrothymine	129.066215				160.432																																																																																															
+				(4-Hydroxybenzoyl)choline	224.1283798				261.734																																																																																															
+				PC(18:1(11Z)/P-16:0)	744.5906359				171.639																																																																																															
+				PC(18:0/22:6(4Z,7Z,10Z,13Z,16Z,19Z))	834.6006016				164.908																																																																																															
+				PC(20:4(8Z,11Z,14Z,17Z)/20:3(8Z,11Z,14Z))	832.5848505				164.908																																																																																															
+				PC(22:5(7Z,10Z,13Z,16Z,19Z)/20:1(11Z))	862.6305176				62.0953																																																																																															
+				Arborinine	286.1074954				301.654																																																																																															
+				PC(20:4(5Z,8Z,11Z,14Z)/P-18:1(11Z))	792.5898294				162.632																																																																																															
+				4-ethylamino-6-isopropylamino-1,3,5-triazin-2-ol	198.1353766				488.751																																																																																															
+				SM(d18:1/18:1(9Z))	729.5906665				205.6555																																																																																															
+				Asparaginyl-Valine	232.129444				336.9115																																																																																															
+				L-prolyl-L-proline	213.1237856				432.724																																																																																															
+				13-Heptadecyn-1-ol	253.2527124				57.7426																																																																																															
+				PC(15:0/15:0)	706.5377448				176.2915																																																																																															
+				3-Methyl sulfolene	133.0321359				304.118																																																																																															
+				Rotundine A	232.1698375				228.15																																																																																															
+				PC(22:5(7Z,10Z,13Z,16Z,19Z)/18:4(6Z,9Z,12Z,15Z))	828.5501274				167.1225																																																																																															
+				PI(20:2(11Z,14Z)/18:2(9Z,12Z))	887.5634705				215.543																																																																																															
+				Norambreinolide	251.2006028				106.675																																																																																															
+				Elenaic acid	243.0864236				102.1095																																																																																															
+				3,5,6-Trihydroxy-3',4',7-trimethoxyflavone 3-glucuronide	537.1203316				255.145																																																																																															
+				3-Methyl-alpha-ionyl acetate	251.2005411				139.674																																																																																															
+				2-O-p-Coumaroylhydroxycitric acid	355.0697885				30.1893																																																																																															
+				PE(P-18:1(11Z)/18:2(9Z,12Z))	726.543921				168.945																																																																																															
+				Isopimpinellin	269.0442249				248.976																																																																																															
+				2,4-Dimethyloxazole	98.06060534				40.44755																																																																																															
+				Prolyl-Alanine	187.1081625				354.584																																																																																															
+				threo-Syringoylglycerol	245.0997285				265.9725																																																																																															
+				Ethyl methyl trisulfide	140.9859664				26.74105																																																																																															
+				[12]-Gingerol	396.3108083				206.406																																																																																															
+				Farnesol	261.1598406				228.49																																																																																															
+				Cholic acid	426.3216537				243.538																																																																																															
+				(?¡À)-Metalaxyl	280.1544403				261.434																																																																																															
+				alpha-Chaconine	852.5229941				285.4595																																																																																															
+				PE(P-18:1(9Z)/20:3(5Z,8Z,11Z))	752.5584835				163.753																																																																																															
+				PE(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/22:6(4Z,7Z,10Z,13Z,16Z,19Z))	836.5278046				286.591																																																																																															
+				2-Oxoarginine	174.0877427				401.207																																																																																															
+				Desglucocheirotoxin	573.2634418				429.313																																																																																															
+				Stigmastane-3,6-dione	429.3727525				30.1528																																																																																															
+				PE(P-18:1(11Z)/18:3(6Z,9Z,12Z))	724.5273114				166.014																																																																																															
+				Alanyl-Proline	187.1081425				338.213																																																																																															
+				Histidinyl-Tryptophan	342.1561196				311.062																																																																																															
+				PE(P-18:1(9Z)/20:5(5Z,8Z,11Z,14Z,17Z))	748.5273176				62.72765																																																																																															
+				Benzoyl glucuronide (Benzoic acid)	299.0786148				328.532																																																																																															
+				PI(18:2(9Z,12Z)/16:0)	835.5283213				510.31																																																																																															
+				Glaucarubin	479.2296029				231.678																																																																																															
+				PE(22:4(7Z,10Z,13Z,16Z)/14:0)	740.5232802				171.7055																																																																																															
+				PE(P-18:1(11Z)/22:4(7Z,10Z,13Z,16Z))	778.5755525				163.672																																																																																															
+				2,6 Dimethylheptanoyl carnitine	302.2326054				224.6735																																																																																															
+				PE(P-18:1(11Z)/22:5(4Z,7Z,10Z,13Z,16Z))	776.5594995				62.0922																																																																																															
+				Quinaldine	144.081095				279.6165																																																																																															
+				Genistein	271.0603673				329.742																																																																																															
+				PS(20:5(5Z,8Z,11Z,14Z,17Z)/18:2(9Z,12Z))	806.5008893				507.864																																																																																															
+				LysoPC(22:1(13Z))	578.4280434				214.364																																																																																															
+				PS(18:0/22:0)	848.6304488				34.81905																																																																																															
+				PE(16:1(9Z)/14:1(9Z))	660.4642733				50.6724																																																																																															
+				Proline betaine	144.1021479				51.82815																																																																																															
+				Leucyl-Tyrosine	295.1652202				52.96635																																																																																															
+				PE(P-18:1(9Z)/16:1(9Z))	700.5269016				170.606																																																																																															
+				(E)-1-Propenyl 1-(propylthio)propyl disulfide	223.0639428				30.19675																																																																																															
+				PE(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/P-16:0)	748.5273114				164.852																																																																																															

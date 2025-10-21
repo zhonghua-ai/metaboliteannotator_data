@@ -1,0 +1,130 @@
+(2S,3R)-capreomycidine	135471152
+(2S,3R)-capreomycidine	86289110
+(2S)-2-[(R)-1-carboxyethylamino]pentanoic acid	440979
+(2S)-2-acetamido-4-aminobutanoic acid	10953804
+(3R)-5-guanidino-3-methyl-2-oxopentanoic acid zwitterion	170835711
+(N(omega)-L-arginino)succinic acid	439998
+(R)-beta-alanopine	24906320
+(R)-carnitinamide	11701090
+(R)-noradrenaline	439260
+(S)-2-acetamido-6-oxopimelic acid	440719
+(S)-oxalosuccinic acid	5496597
+1-(sn-glycero-3-phospho)-1D-myo-inositol	45480545
+1-[3-(dimethylamino)propyl]-1-(4-fluorophenyl)-1,3-dihydro-2-benzofuran-5-carbonitrile	2771
+1-deoxy-D-threo-hexo-2,5-diulose 6-phosphate	25137933
+10-formyltetrahydrofolic acid	135398556
+1D-myo-inositol 2-acetamido-2-deoxy-alpha-D-glucopyranoside	10452519
+2-amino-2,3,7-trideoxy-D-lyxo-hept-6-ulosonic acid	25137912
+2-S-Glutathionyl acetate	11954071
+2,2'-iminodipropanoic acid	439943
+2,4-diacetamido-2,4,6-trideoxy-alpha-D-mannopyranose	52940203
+2'-N-acetylparomamine	46173948
+3-(indol-3-yl)lactic acid	92904
+3-dehydrosphinganine	439853
+3-dehydrosphingosine	9839212
+3-methyl-L-tyrosine	159657
+4-(L-gamma-glutamylamino)butanoic acid	23724570
+4-(trimethylammonio)but-2-enoate	589
+4-(trimethylammonio)but-2-enoate	5462194
+4-oxoglutaramate	5460039
+5-formimidoyltetrahydrofolic acid	135398659
+5-guanidino-2-oxopentanoic acid	558
+5'-S-methyl-5'-thioinosine	135511888
+6-O-acetyl-beta-D-glucose	439780
+7,9-dihydro-1H-purine-2,6,8(3H)-trione	1175
+9H-xanthine	1188
+Ac-Asp-Glu	188803
+acetylpyruvic acid	21919
+adenosine 5'-(hexahydrogen pentaphosphate)	193491
+alpha-D-glucosamine 6-phosphate	25244770
+alpha-D-glucosamine 6-phosphate	439217
+alpha,alpha-trehalose 6-phosphate	122336
+amidinoproclavaminic acid	441124
+anserine	112072
+bacilysin	86583338
+beta-Asp-Arg	44602459
+beta-citrylglutamic acid	189741
+bilirubin IXalpha	5280352
+CDP-choline(1+)	13805
+choline alfoscerate	657272
+cis,cis-2,4-dihydroxy-5-methyl-6-oxo-2,4-hexadienoic acid	
+D-pantetheine 4'-phosphate	115254
+D-ribosylnicotinic acid	161234
+dihydroclavaminic acid	441125
+feruloylagmatine	46173376
+gamma-amino-gamma-cyanobutanoic acid	440769
+gamma-Glu-Ala	440103
+gamma-glutamyltyramine	10214674
+gamma-L-Glutamyl-L-2-aminobutyrate	7014903
+gamma-L-Glutamyl-S-(hercyn-2-yl)-L-cysteine S-oxide	86289928
+gamma-L-Glutamyl-S-(hercyn-2-yl)-L-cysteine S-oxide	86289929
+gamma-L-glutamylputrescine	20841830
+glutathionylspermidine	440772
+glycerophosphatidylethanolamine	123874
+hexadecanal	984
+Indole-3-acetyl-epsilon-L-lysine	161240
+Indole-3-acetyl-epsilon-L-lysine	3344370
+Isoniazid alpha-ketoglutaric acid	9576951
+L-2-aminopentanoic acid	65098
+L-4-Hydroxyphenylglycyl-L-arginine	92042776
+L-alanyl-D-glutamic acid	14534790
+L-Alanyl-gamma-D-glutamyl-L-lysine	42609676
+L-alanyl-gamma-D-glutamyl-meso-2,6-diaminoheptanedioate	25246068
+L-alanyl-gamma-D-glutamyl-meso-2,6-diaminoheptanedioate	25203562
+L-allysine	160603
+L-arogenic acid	439319
+L-gamma-glutamyl-L-cysteine	123938
+L-homophenylalanine	2724505
+L-tyrosine methyl ester 4-sulfate	440256
+LL-2,6-diaminopimelic acid	439283
+meso-2,6-diaminopimelic acid	99290
+methylglyoxal	880
+N-(carboxymethyl)-D-alanine	5462254
+N-[(R)-4-phosphopantothenoyl]-L-cysteine	440304
+N-acetyl-beta-D-glucosaminylamine	439454
+N-acetyl-beta-D-mannosamine	11096158
+N-acetyl-beta-D-mannosamine	3084028
+N-acetyl-D-glucosamine 6-phosphate	440996
+N-acetyl-L-citrulline	656979
+N-acetyl-LL-2,6-diaminopimelate(2-)	51351649
+N-formyl-L-glutamic acid	439376
+N-methyl-2-oxoglutaramic acid	440065
+N-methyl-4-pyridone-3-carboxamide	440810
+N-methyl-L-alanine	5288725
+N,N,N-trimethylglycinium	248
+N(1)-aminoaminopropylagmatine	541551
+N(2)-[4-(indol-3-yl)butanoyl]-L-glutamine	137553774
+N(2)-acetyl-L-ornithine	439232
+N(2)-phenylacetyl-L-glutamine	92258
+N(2)-succinyl-L-arginine	439968
+N(4)-(beta-N-acetyl-D-glucosaminyl)-L-asparagine	123826
+N(4)-acetylcytidine	107461
+N(5)-(L-1-carboxyethyl)-L-ornithine	128597
+N(5)-[(hydroxyamino)(imino)methyl]-L-ornithine	123895
+N(5)-ethyl-L-glutamine	439378
+N(5)-hydroxy-L-ornithine	169671
+N(6)-[(3R)-3-methyl-D-ornithyl]-L-lysine	57339222
+N(6)-acetyl-L-lysine	92832
+N(6)-acetyl-N(6)-hydroxy-L-lysine	128888
+N(6)-hydroxy-L-lysine	439370
+N(6)-methyl-L-lysine	164795
+N(6),N(6),N(6)-trimethyl-L-lysine	440121
+N(6),N(6),N(6)-trimethyl-L-lysine	6992003
+N(6),N(6),N(6)-trimethyl-L-lysine	440120
+N(alpha)-gamma-L-glutamylhistamine	440238
+N(alpha),N(alpha),N(alpha)-trimethyl-L-histidine	5459798
+N(omega)-(ADP-D-ribosyl)-L-arginine	46173712
+N(omega),N(omega)-dimethyl-L-arginine	123831
+NAD zwitterion	5892
+nicotinic acid	938
+nocardicin G	13942922
+O-carbamoyl-L-serine	439881
+O-palmitoyl-L-carnitine	11953816
+paromamine	439560
+pipecolic acid	849
+pseudouridine 5'-phosphate	439424
+S-(2,2-Dichloro-1-hydroxy)ethyl glutathione	11954070
+S-(5-deoxy-D-ribos-5-yl)-L-homocysteine	24798681
+S-inosyl-L-homocysteine	135398693
+UDP-N-acetyl-3-O-(1-carboxyvinyl)-alpha-D-glucosamine	172502
+

@@ -1,0 +1,209 @@
+database_identifier	chemical_formula	smiles	inchi	metabolite_identification	mass_to_charge	fragmentation	modifications	charge	retention_time	taxid	species	database	database_version	reliability	uri	search_engine	search_engine_score	smallmolecule_abundance_sub	smallmolecule_abundance_stdev_sub	smallmolecule_abundance_std_error_sub	CTR104	CTR103	CTR108	CTR101	CTR109	CTR110	CTR111	CTR112	CTR105	CTR106	CTR102	CTR107	CTR205	CTR204	CTR201	CTR206	CTR202	CTR207	CTR203	HC104	HC105	HC103	HC106	HC101	HC107	HC108	HC102	HC109	HC110	HC203	HC207	HC208	HC205	HC209	HC201	HC206	HC204	HC202	HT107	HT110	HT111	HT102	HT103	HT106	HT108	HT105	HT104	HT101	HT109	HT201	HT202	HT203	HT205	HT206	HT204	H107	H102	H103	H108	H101	H109	H110	H104	H105	H106	H205	H210	H202	H204	H207	H201	H208	H203	H209	H206	QC01	QC02	QC03	QC04	QC05	QC06	QC07	QC08	QC09
+				Adenine	134.0467194				173.352																																																																																															
+				But-2-enoic acid	85.02876184				315.113																																																																																															
+				Ketoleucine	129.0551898				205.7545																																																																																															
+				Pyruvic acid	87.0081338				236.748																																																																																															
+				Isopalmitic acid	255.232676				36.38415																																																																																															
+				Linoleic acid	279.2329411				37.6351																																																																																															
+				L-Leucine	130.0866878				284.8005																																																																																															
+				Palmitoleic acid	253.2173633				36.5313																																																																																															
+				L-Norleucine	130.0866936				295.3135																																																																																															
+				gamma-Aminobutyric acid	102.0553907				343.1725																																																																																															
+				Alpha-Linolenic acid	277.2175446				44.4485																																																																																															
+				1H-Indole-3-carboxaldehyde	144.0449956				35.21045																																																																																															
+				Eicosadienoic acid	307.2644084				39.8664																																																																																															
+				L-Proline	114.0553539				329.004																																																																																															
+				L-Valine	116.0710336				319.677																																																																																															
+				L-Lactic acid	89.02353155				235.613																																																																																															
+				Glycolic acid	75.00798127				281.731																																																																																															
+				Deoxycholic acid	391.2856507				158.274																																																																																															
+				Arachidonic acid	303.2331662				39.9227																																																																																															
+				Caprylic acid	143.1073674				96.6779																																																																																															
+				Cohumulone	347.1867254				81.7428																																																																																															
+				p-Cresol	107.0437854				53.2799																																																																																															
+				Tauroursodeoxycholic acid	498.2894837				156.293																																																																																															
+				Pelargonic acid	157.1229595				52.1283																																																																																															
+				Cholic acid	407.2804397				243.689																																																																																															
+				16-Hydroxy hexadecanoic acid	271.227863				52.2774																																																																																															
+				Leucinic acid	131.0708093				141.335																																																																																															
+				Dodecanoic acid	199.1700191				36.3176																																																																																															
+				9-Decenoic acid	169.1231207				52.2399																																																																																															
+				Sarcosine	88.03964046				364.5445																																																																																															
+				Ricinoleic acid	297.2437896				320.949																																																																																															
+				8,9-DiHETrE	337.2387749				183.69																																																																																															
+				beta-Glycyrrhetinic acid	469.3323243				60.0861																																																																																															
+				9,10-epoxyoctadecanoic acid	297.2437786				393.3285																																																																																															
+				Theophylline	179.0572226				56.7087																																																																																															
+				Cyclamic acid	178.0541297				61.3498																																																																																															
+				4-Hydroxyproline	130.0504578				364.529																																																																																															
+				[12]-Gingerol	377.2701404				161.961																																																																																															
+				Valeric acid	101.0601424				56.42475																																																																																															
+				Acetaminophen	150.0555755				38.49965																																																																																															
+				Creatinine	112.0509994				183.9035																																																																																															
+				4-Dodecylbenzenesulfonic Acid	325.1843975				705.066																																																																																															
+				9,10-DHOME	313.2385964				78.46145																																																																																															
+				Xanthine	151.0257629				231.008																																																																																															
+				(2E)-Decenoyl-ACP	128.0711925				327.938																																																																																															
+				Uracil	111.0193866				173.571																																																																																															
+				3-Carboxy-4-methyl-5-propyl-2-furanpropionic acid	239.0924267				206.8935																																																																																															
+				Bovinic acid	279.2331794				96.0004																																																																																															
+				Indoxyl sulfate	212.0018945				27.1562																																																																																															
+				Uridine	243.062142				172.4435																																																																																															
+				5,6-DHET	337.2388472				72.6312																																																																																															
+				Sinapyl alcohol	209.0817683				81.894																																																																																															
+				Leukotriene B4	335.2229428				174.756																																																																																															
+				Jasmonic acid	209.1182813				97.8905																																																																																															
+				Ethyl dodecanoate	227.2015486				46.5405																																																																																															
+				Ribothymidine	257.0778157				150.5625																																																																																															
+				Pyrrole-2-carboxylic acid	110.0241585				324.442																																																																																															
+				2-Hydroxybutyric acid	103.0393504				204.903																																																																																															
+				Formylanthranilic acid	164.0349195				84.2284																																																																																															
+				Calcidiol	399.3271303				183.261																																																																																															
+				Beta-D-Galactose	179.0557635				314.8535																																																																																															
+				L-Tyrosine	180.0663537				323.18																																																																																															
+				Terephthalic acid	165.0189945				413.341																																																																																															
+				N-Acetyl-L-alanine	130.0504394				270.7405																																																																																															
+				Hexadecanedioic acid	285.2071464				206.894																																																																																															
+				Leukotriene B5	333.2073645				175.6125																																																																																															
+				Pyroglutamic acid	128.0346582				317.323																																																																																															
+				Deoxyribose 1-phosphate	213.0169906				80.7726																																																																																															
+				3b-Hydroxy-5-cholenoic acid	373.2751942				62.42755																																																																																															
+				(9xi,10xi,12xi)-9,10-Dihydroxy-12-octadecenoic acid	313.2385665				176.807																																																																																															
+				Hypoxanthine	135.0306086				183.611																																																																																															
+				Heptadecanoic acid	269.2486435				40.38																																																																																															
+				D-Glutamine	145.0612903				391.029																																																																																															
+				Propylparaben	179.0708968				34.0093																																																																																															
+				(10E,12Z)-(9S)-9-Hydroperoxyoctadeca-10,12-dienoic acid	311.2231092				203.425																																																																																															
+				Inosine	267.0735636				234.475																																																																																															
+				D-Glucose	179.054091				211.4695																																																																																															
+				L-Fucose	163.0608893				231.007																																																																																															
+				Phenylacetylglutamine	263.1036333				244.883																																																																																															
+				D-2,3-Dihydroxypropanoic acid	105.0186768				317.599																																																																																															
+				24-Epibrassinolide	479.3379271				204.608																																																																																															
+				Succinic anhydride	99.00810536				94.282																																																																																															
+				Ornithine	131.0820988				409.619																																																																																															
+				Hexylresorcinol	193.1232735				51.0919																																																																																															
+				gamma-CEHC	263.1289812				84.1835																																																																																															
+				2-Hydroxyethanesulfonate	124.9908564				159.631																																																																																															
+				Carnosol	329.1762292				77.26155																																																																																															
+				Pseudouridine	243.0623737				260.203																																																																																															
+				Hippuric acid	178.0507025				211.4695																																																																																															
+				Guanosine	282.0845559				283.6635																																																																																															
+				Ethyl oleate	309.2799991				41.42315																																																																																															
+				Gibberellin A44	345.1710222				218.327																																																																																															
+				3-Methoxybenzenepropanoic acid	179.071137				87.51215																																																																																															
+				Pentadecanoic acid	241.217417				683.149																																																																																															
+				L-Gulonolactone	177.0402326				62.4045																																																																																															
+				Prostaglandin B1	335.2229346				95.5983																																																																																															
+				L-Phenylalanine	164.0712391				317.175																																																																																															
+				Stearic acid	283.2639368				37.51895																																																																																															
+				Prostaglandin J2	333.2073997				101.208																																																																																															
+				Indolelactic acid	204.0665176				182.8055																																																																																															
+				Pyrrolidonecarboxylic acid	128.0348152				362.202																																																																																															
+				D-Xylitol	151.0607597				98.199																																																																																															
+				Homocysteine	134.0276521				316.23																																																																																															
+				D-Xylose	149.0451404				96.6984																																																																																															
+				Racemethionine	148.0433072				304.279																																																																																															
+				L-Serine	104.0346862				394.561																																																																																															
+				N-Acetyl-L-phenylalanine	206.0822676				201.149																																																																																															
+				Benzyl acetate	149.0602761				89.7954																																																																																															
+				Dibutyl phthalate	277.1481229				22.4694																																																																																															
+				Perillic acid	165.0917892				54.2685																																																																																															
+				Citrulline	174.0882188				409.782																																																																																															
+				Diethyl phthalic acid	221.0819651				67.0301																																																																																															
+				Oleoyl glycine	338.2702374				116.218																																																																																															
+				5-Methylcytidine	256.0938933				225.792																																																																																															
+				Sedoheptulose	209.0666128				62.3954																																																																																															
+				Taurocholic acid	514.2841072				220.608																																																																																															
+				Succinic acid semialdehyde	101.023733				218.102																																																																																															
+				myo-Inositol	179.0559039				407.387																																																																																															
+				Methylsuccinic acid	131.0344446				319.2325																																																																																															
+				alpha-Tocopherol	429.3738387				30.58905																																																																																															
+				Galactinol	341.1091092				388.677																																																																																															
+				1,3,5-Trihydroxybenzene	125.0238739				319.677																																																																																															
+				Azelaic acid	187.0973681				358.6265																																																																																															
+				Gentisic acid	153.0189326				64.7755																																																																																															
+				Aldehydo-D-xylose	149.0451486				83.1045																																																																																															
+				3-Sulfinoalanine	152.0019498				203.372																																																																																															
+				Indoleacetic acid	174.0558284				142.623																																																																																															
+				Androsterone sulfate	369.1739428				28.32705																																																																																															
+				Docosapentaenoic acid (22n-3)	329.2484692				42.9868																																																																																															
+				Maslinic acid	471.3478607				57.9574																																																																																															
+				Glycyl-Valine	173.092912				323.143																																																																																															
+				D-Ribose	149.0451412				318.78																																																																																															
+				Dodecanedioic acid	229.1445052				302.7																																																																																															
+				3-Hydroxyisovaleric acid	117.0550825				159.364																																																																																															
+				Salicyluric acid	194.0457369				176.7675																																																																																															
+				5a-Tetrahydrocorticosterone	349.2387618				183.554																																																																																															
+				Gingerol	293.1760668				204.141																																																																																															
+				1H-Indole-2,3-dione	146.024274				45.3381																																																																																															
+				12-Methyltridecanoic acid	227.2014971				208.029																																																																																															
+				Hydrogen phosphate	96.96911949				206.9105																																																																																															
+				L-Isoleucine	130.0868481				323.144																																																																																															
+				Mesaconic acid	129.0187853				209.2105																																																																																															
+				3-Hydroxybutyric acid	103.0393556				284.779																																																																																															
+				Prostaglandin D2	351.2212026				38.56785																																																																																															
+				Methyl jasmonate	223.1338058				174.702																																																																																															
+				Acetylglycine	116.0347969				201.8055																																																																																															
+				3,7-Dimethyluric acid	195.0507661				370.489																																																																																															
+				3-Hydroxycapric acid	187.133765				64.77085																																																																																															
+				Dihydrojasmonic acid	211.133768				95.62185																																																																																															
+				Phenylglyoxylic acid	149.024071				53.3193																																																																																															
+				3-Methoxy-4-hydroxyphenylethyleneglycol sulfate	263.0232651				43.0805																																																																																															
+				Isocitric acid	191.0194423				95.2847																																																																																															
+				L-Erythrulose	119.0343721				319.677																																																																																															
+				xi-2,3-Dihydro-2-oxo-1H-indole-3-acetic acid	190.0517064				236.751																																																																																															
+				Methylglutaric acid	145.0501897				87.60575																																																																																															
+				Acetaminophen glucuronide	326.0885171				322.053																																																																																															
+				Malonic acid	103.0030097				105.659																																																																																															
+				N4-Acetylcytidine	284.088926				179.046																																																																																															
+				Dimethylmalonic acid	131.0345257				399.2355																																																																																															
+				2-Hydroxy-3-methylbutyric acid	117.0551006				232.175																																																																																															
+				D-Mannose	179.0559627				294.438																																																																																															
+				Heptanoic acid	129.0916344				4.40225																																																																																															
+				Indole-3-propionic acid	188.0713993				97.7332																																																																																															
+				(R)-3-Hydroxy-tetradecanoic acid	243.1966515				68.16035																																																																																															
+				Nicotinic acid	122.0218004				375.03																																																																																															
+				Cyanuric acid	128.0096482				31.7121																																																																																															
+				N-Methyl-D-aspartic acid	146.0453847				168.8695																																																																																															
+				3-Hydroxymethylglutaric acid	161.0451215				218.326																																																																																															
+				N-Acetylserine	146.0455538				415.745																																																																																															
+				Phosphocreatine	210.0268444				291.825																																																																																															
+				Xanthoxylin	195.066268				151.7225																																																																																															
+				Hydroxyoctanoic acid	159.1022666				94.42245																																																																																															
+				5-Hydroxy-L-tryptophan	219.0774566				51.0511																																																																																															
+				Ascorbic acid	175.0246103				94.7674																																																																																															
+				Cyclohexanecarboxylic acid	127.0759509				67.0603																																																																																															
+				Threonic acid	135.0293893				326.675																																																																																															
+				Butylparaben	193.0868861				122.093																																																																																															
+				L-Allothreonine	118.0503993				370.464																																																																																															
+				2-Ketobutyric acid	101.0237377				318.687																																																																																															
+				L-Kynurenine	207.0773868				284.7985																																																																																															
+				Sepiapterin	236.0775754				86.4982																																																																																															
+				Ethyl glucuronide	221.0665498				113.8255																																																																																															
+				Cytidine	242.0798518				405.0945																																																																																															
+				Glutaric acid	131.034535				208.514																																																																																															
+				Geranic acid	167.1074732				55.5778																																																																																															
+				Citric acid	191.019471				176.825																																																																																															
+				Deoxycytidine	226.0833055				313.128																																																																																															
+				Oxoglutaric acid	145.0138662				60.2116																																																																																															
+				3,4-Dihydroxymandelic acid	183.0297005				123.103																																																																																															
+				Gamma-Linolenic acid	277.2174581				96.652																																																																																															
+				Imidazoleacetic acid	125.0351254				72.5493																																																																																															
+				Demethylated antipyrine	173.0717908				47.5841																																																																																															
+				2-Ketohexanoic acid	129.0551654				29.47215																																																																																															
+				4-Hydroxybenzaldehyde	121.0289563				37.4572																																																																																															
+				2,2-Dimethylsuccinic acid	145.0502674				5.00678																																																																																															
+				Paliperidone	425.2003489				57.8852																																																																																															
+				Quinolinic acid	166.0143345				100.127																																																																																															
+				Esculentic acid (Diplazium)	487.3426486				96.74355																																																																																															
+				p-Cresol sulfate	187.0064831				23.6513																																																																																															
+				Parabanic Acid	112.9986911				183.2945																																																																																															
+				Adipic acid	145.0502362				370.437																																																																																															
+				2',4',6'-Trihydroxyacetophenone	167.0345681				45.3431																																																																																															
+				3-Methylxanthine	165.0404772				85.28425																																																																																															
+				(?¡À)-Tryptophan	203.0823496				283.066																																																																																															
+				2-Amino-3-methylimidazo[4,5-f]quinoline	197.0818015				346.6675																																																																																															
+				Ethyl hexadecanoate	283.2643614				70.3515																																																																																															
+				3-Methylindole	130.0584174				48.9146																																																																																															
+				Diacetone alcohol	115.0758717				20.0837																																																																																															
